@@ -1,0 +1,3842 @@
+[
+  {
+    "id": 10941737664858,
+    "title": "42 Sebum Balancing Sulfur Serum (B2B)",
+    "handle": "42-sebum-balancing-sulfur-serum-b2b",
+    "body_html": "<p><span class=\"left_line teksatir\"><span><span dir=\"auto\">This sulfur-infused serum, developed to target and balance localized imperfections, helps balance excess sebum, cleanses pores, and contributes to a cleaner complexion. Its concentrated and targeted formula allows for application only to areas where needed. It provides a more balanced, calm, and purified appearance to the skin.</span></span></span></p>",
+    "published_at": "2026-08-08T03:39:43+02:00",
+    "created_at": "2026-07-25T04:36:59+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54537218949466,
+        "title": "30ml",
+        "option1": "30ml",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "35.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10941737664858,
+        "created_at": "2026-08-08T12:07:39+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72152297767258,
+        "created_at": "2026-05-05T11:44:33+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T11:44:36+02:00",
+        "product_id": 10941737664858,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/s.o--c8dc6cea3_65d9889c-c56a-4287-8394-bd10aa31d6b9.jpg?v=1777974276",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72152297668954,
+        "created_at": "2026-05-05T11:44:33+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T11:44:35+02:00",
+        "product_id": 10941737664858,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/s.o-0-ab2f-44a_ca95ccdb-1e06-4d1b-8c29-4ae6fccfee9e.jpg?v=1777974275",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152297800026,
+        "created_at": "2026-05-05T11:44:33+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T11:44:35+02:00",
+        "product_id": 10941737664858,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/s.o-de668ac532_a134f1fe-5a1b-4350-994b-35156853b963.jpg?v=1777974275",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152297734490,
+        "created_at": "2026-05-05T11:44:33+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T11:44:36+02:00",
+        "product_id": 10941737664858,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/s.o-a-0e97-435_beed3938-31b4-444a-acd3-c2e1393ff5e0.jpg?v=1777974276",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152297701722,
+        "created_at": "2026-05-05T11:44:33+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T11:44:38+02:00",
+        "product_id": 10941737664858,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/s.o-3-adab-090_b728094a-946f-4d77-84b8-98c0ab4965e9.jpg?v=1777974278",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Volume",
+        "position": 1,
+        "values": [
+          "30ml"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10941737828698,
+    "title": "46 Collagen-Supported Vitamin C Serum (B2B)",
+    "handle": "46-collagen-supported-vitamin-c-serum-b2b",
+    "body_html": "<p><span>Developed to support and balance skin appearance, this serum's formula, containing 4.5% marine collagen and 0.5% vitamin C, helps the skin achieve a firmer, fuller, and more vibrant look. Thanks to its antioxidant effect, it protects the skin against environmental damage, and with regular use, it helps the skin look smoother, fuller, and more refined.</span></p>",
+    "published_at": "2026-08-06T03:22:09+02:00",
+    "created_at": "2026-07-25T04:37:41+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54473408053594,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "58.00",
+        "grams": 0,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10941737828698,
+        "created_at": "2026-07-25T04:37:41+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72155061125466,
+        "created_at": "2026-05-05T15:14:21+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T15:14:24+02:00",
+        "product_id": 10941737828698,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/kolajen-destekli-c-vitamini-serumu-f01123.jpg?v=1777986864",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72155061092698,
+        "created_at": "2026-05-05T15:14:21+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T15:14:24+02:00",
+        "product_id": 10941737828698,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/kolajen-destekli-c-vitamini-serumu-38d124_1.jpg?v=1777986864",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155061059930,
+        "created_at": "2026-05-05T15:14:21+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T15:14:24+02:00",
+        "product_id": 10941737828698,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/kolajen-destekli-c-vitamini-serumu-2c9f5d_1.jpg?v=1777986864",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155061027162,
+        "created_at": "2026-05-05T15:14:21+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T15:14:23+02:00",
+        "product_id": 10941737828698,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/kolajen-destekli-c-vitamini-serumu--730ae_1.jpg?v=1777986863",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155060994394,
+        "created_at": "2026-05-05T15:14:21+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T15:14:24+02:00",
+        "product_id": 10941737828698,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/kolajen-destekli-c-vitamini-serumu-a05d-c_1.jpg?v=1777986864",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10947755082074,
+    "title": "Stretch Mark Training (included 1x DS V-LINE Stretch Marks collagen threads) (B2B)",
+    "handle": "stretch-mark-training-included-1x-ds-v-line-stretch-marks-collagen-threads-b2b",
+    "body_html": "<p><meta charset=\"utf-8\"><span>Expand your range of services with the DS V-LINE Stretch Marks training course — a professional online program designed for estheticians, skin care specialists, naturopaths, and beauty salons.</span></p>\n<p><span><meta charset=\"utf-8\"> <strong>Included in the package (products with digital training):</strong><br>* 1 × DS V-LINE Stretch Marks collagen threads<br>* For up to 10 professional treatments<br>* 1 × DS V-LINE Stem Cell Serum for up to 10 applications<br>* Online practical training<br>* Extensive training material as PDF<br>* Access to online training<br>* Professional treatment protocol<br>* Marketing material for your studio<br>* Social media templates<br>* Information material for your customers</span></p>",
+    "published_at": "2026-08-04T02:18:56+02:00",
+    "created_at": "2026-08-04T02:18:12+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "Professional",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54497051017562,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "707.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10947755082074,
+        "created_at": "2026-08-04T02:18:13+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 60793601720666,
+        "created_at": "2025-04-21T11:51:26+02:00",
+        "position": 1,
+        "updated_at": "2025-04-21T11:51:29+02:00",
+        "product_id": 10947755082074,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/DS-V-Line-Stretch-marks-1-754x1024.png?v=1745229089",
+        "width": 754,
+        "height": 1024
+      },
+      {
+        "id": 60911911207258,
+        "created_at": "2025-04-26T13:06:52+02:00",
+        "position": 2,
+        "updated_at": "2026-03-09T07:16:37+01:00",
+        "product_id": 10947755082074,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/collagen-thread-Stretch-markes.png?v=1773036997",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10947755049306,
+    "title": "Stretch Mark Training (included 1x DS V-LINE Stretch Marks collagen threads)",
+    "handle": "stretch-mark-training-included-1x-ds-v-line-stretch-marks-collagen-threads",
+    "body_html": "<p><meta charset=\"utf-8\"><span>Expand your range of services with the DS V-LINE Stretch Marks training course — a professional online program designed for estheticians, skin care specialists, naturopaths, and beauty salons.</span></p>\n<p><span><meta charset=\"utf-8\">\n<strong>Included in the package:</strong><br>* 1 × DS V-LINE Stretch Marks collagen threads<br>* For up to 10 professional treatments<br>* 1 × DS V-LINE Stem Cell Serum for up to 10 applications<br>* Online practical training<br>* Extensive training material as PDF<br>* Access to online training<br>* Professional treatment protocol<br>* Marketing material for your studio<br>* Social media templates<br>* Information material for your customers</span></p>",
+    "published_at": "2026-08-04T02:17:25+02:00",
+    "created_at": "2026-08-04T02:17:24+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "Training",
+    "tags": [
+      "expert-only"
+    ],
+    "variants": [
+      {
+        "id": 54497050984794,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "price": "707.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10947755049306,
+        "created_at": "2026-08-04T02:17:24+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 60793601720666,
+        "created_at": "2025-04-21T11:51:26+02:00",
+        "position": 1,
+        "updated_at": "2025-04-21T11:51:29+02:00",
+        "product_id": 10947755049306,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/DS-V-Line-Stretch-marks-1-754x1024.png?v=1745229089",
+        "width": 754,
+        "height": 1024
+      },
+      {
+        "id": 60911911207258,
+        "created_at": "2025-04-26T13:06:52+02:00",
+        "position": 2,
+        "updated_at": "2026-03-09T07:16:37+01:00",
+        "product_id": 10947755049306,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/collagen-thread-Stretch-markes.png?v=1773036997",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10947753247066,
+    "title": "German Lift Collagen Thread Training (B2B)",
+    "handle": "german-lift-collagen-thread-training-b2b",
+    "body_html": "<p><meta charset=\"utf-8\"><span>Expand your range of treatments with the DS V-LINE German Lift collagen thread training - a professional online training course for beauticians, skin experts, alternative practitioners as well as beauty and cosmetic institutes.</span></p>\n<p><span><meta charset=\"utf-8\"> <strong>After purchasing you will receive a box and the digital training included:</strong><br>* Immediate access to online practical training<br>* Access to the training portal<br>* Extensive training material as PDF<br>* Professional treatment protocol* Marketing materials<br>* Social media templates<br>* Information material for your customers</span></p>",
+    "published_at": "2026-08-04T01:59:43+02:00",
+    "created_at": "2026-08-04T01:58:54+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "Training",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54497046757722,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": false,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "571.00",
+        "grams": 0,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10947753247066,
+        "created_at": "2026-08-04T01:58:54+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 73883756265818,
+        "created_at": "2026-07-25T15:47:21+02:00",
+        "position": 1,
+        "updated_at": "2026-07-25T15:47:25+02:00",
+        "product_id": 10947753247066,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/Collagen_Thread_200d8add-12bb-426f-bece-7ca24d581b67.jpg?v=1784987245",
+        "width": 1206,
+        "height": 1776
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10947753214298,
+    "title": "German Lift Collagen Thread Training",
+    "handle": "german-lift-collagen-thread-training",
+    "body_html": "<p><meta charset=\"utf-8\"><span>Expand your range of treatments with the DS V-LINE German Lift collagen thread training - a professional online training course for beauticians, skin experts, alternative practitioners as well as beauty and cosmetic institutes.</span></p>\n<p><span><meta charset=\"utf-8\">\n<strong>After purchasing you will receive a digital training included:</strong><br>* Immediate access to online practical training<br>* Access to the training portal<br>* Extensive training material as PDF<br>* Professional treatment protocol* Marketing materials<br>* Social media templates<br>* Information material for your customers</span></p>",
+    "published_at": "2026-08-04T01:58:11+02:00",
+    "created_at": "2026-08-04T01:58:10+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "Training",
+    "tags": [
+      "expert-only"
+    ],
+    "variants": [
+      {
+        "id": 54497046724954,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": false,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "price": "0.00",
+        "grams": 0,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10947753214298,
+        "created_at": "2026-08-04T01:58:10+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 73883756265818,
+        "created_at": "2026-07-25T15:47:21+02:00",
+        "position": 1,
+        "updated_at": "2026-07-25T15:47:25+02:00",
+        "product_id": 10947753214298,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/Collagen_Thread_200d8add-12bb-426f-bece-7ca24d581b67.jpg?v=1784987245",
+        "width": 1206,
+        "height": 1776
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10947752722778,
+    "title": "Korean Plump™️ Expert Training (3 × HYA THREAD package)",
+    "handle": "korean-plump™️-expert-training-3-hya-thread-package",
+    "body_html": "<p class=\"PDq2pG_selectionAnchorContainer\"><strong>Experience the next generation of Korean beauty innovation – exclusively from DS V-LINE.</strong><span class=\"PDq2pG_selectionAnchor\"></span></p>\n<p>The <strong>Korean Plump™️ Method</strong> combines advanced, non-invasive techniques to enhance lip volume naturally while restoring skin hydration, elasticity, and a youthful, radiant appearance.</p>\n<p><meta charset=\"utf-8\"><span><strong>included in the product:<br></strong>3 × HYA THREAD package <meta charset=\"utf-8\">(Treatment can be performed on 23 customers)<br><meta charset=\"utf-8\"></span></p>\n<p>✔ Free training included<br>✔ Certificate included<span></span></p>",
+    "published_at": "2026-08-04T01:34:21+02:00",
+    "created_at": "2026-08-04T01:32:39+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "Training",
+    "tags": [
+      "expert-only"
+    ],
+    "variants": [
+      {
+        "id": 54497045643610,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": false,
+        "featured_image": null,
+        "available": true,
+        "price": "471.00",
+        "grams": 2500,
+        "compare_at_price": "492.00",
+        "position": 1,
+        "product_id": 10947752722778,
+        "created_at": "2026-08-04T01:32:39+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 73873246060890,
+        "created_at": "2026-07-24T22:26:53+02:00",
+        "position": 1,
+        "updated_at": "2026-07-24T22:26:56+02:00",
+        "product_id": 10947752722778,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/IMG_7704.jpg?v=1784924816",
+        "width": 1206,
+        "height": 849
+      },
+      {
+        "id": 72490096853338,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 2,
+        "updated_at": "2026-05-21T16:11:17+02:00",
+        "product_id": 10947752722778,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_1.jpg?v=1779372677",
+        "width": 1536,
+        "height": 1536
+      },
+      {
+        "id": 72490096984410,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 3,
+        "updated_at": "2026-05-21T16:11:18+02:00",
+        "product_id": 10947752722778,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_6.png?v=1779372678",
+        "width": 1792,
+        "height": 1792
+      },
+      {
+        "id": 72490097017178,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 4,
+        "updated_at": "2026-05-21T16:11:19+02:00",
+        "product_id": 10947752722778,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_5.png?v=1779372679",
+        "width": 1792,
+        "height": 1792
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10944393183578,
+    "title": "COLLAGEN THREAD Body Firming Gel Thread (B2B)",
+    "handle": "collagen-thread-body-firming-gel-thread-b2b",
+    "body_html": "<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Developed with a collagen- and peptide-enriched formula, this body care gel helps support skin elasticity and promotes a smoother-looking skin texture.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Its thread-form technology dissolves during application, allowing the active structure to deliver intensive care directly onto the skin surface. Enriched with Centella Asiatica and silk proteins, the formula helps soothe the skin and support the skin barrier.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">With regular use, it helps improve the appearance of skin texture, leaving the skin looking firmer, smoother, and more refined.</span></p>",
+    "published_at": "2026-07-28T21:35:48+02:00",
+    "created_at": "2026-07-28T21:35:27+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54483239534938,
+        "title": "Abdomen, Thighs, Buttocks, Arms, Breasts & Hips",
+        "option1": "Abdomen, Thighs, Buttocks, Arms, Breasts & Hips",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "425.00",
+        "grams": 3000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10944393183578,
+        "created_at": "2026-07-28T21:35:27+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72490120282458,
+        "created_at": "2026-05-21T16:12:58+02:00",
+        "position": 1,
+        "updated_at": "2026-05-21T16:13:01+02:00",
+        "product_id": 10944393183578,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/COLLAGENTHREADVu_ecutS_k_las_t_r_c_JelI_cp_1.jpg?v=1779372781",
+        "width": 782,
+        "height": 782
+      },
+      {
+        "id": 72577979515226,
+        "created_at": "2026-05-26T12:03:15+02:00",
+        "position": 2,
+        "updated_at": "2026-05-26T12:03:19+02:00",
+        "product_id": 10944393183578,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/IMG-3150.png?v=1779789799",
+        "width": 800,
+        "height": 1087
+      }
+    ],
+    "options": [
+      {
+        "name": "Körperstelle",
+        "position": 1,
+        "values": [
+          "Abdomen, Thighs, Buttocks, Arms, Breasts & Hips"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10944388301146,
+    "title": "COLLAGEN THREAD Barrier Repair Gel Thread (B2B)",
+    "handle": "collagen-thread-barrier-repair-gel-thread-b2b",
+    "body_html": "<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Developed to support the skin’s recovery process following collagen thread applications, this care gel helps strengthen the skin barrier and soothe the appearance of sensitivity.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Its lightweight and comfortable texture gently envelops the skin, supports moisture balance, and helps promote a calmer and more balanced skin appearance.</span></p>",
+    "published_at": "2026-07-28T21:25:59+02:00",
+    "created_at": "2026-07-28T21:25:35+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54483231211866,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "372.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10944388301146,
+        "created_at": "2026-07-28T21:25:35+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72490056155482,
+        "created_at": "2026-05-21T16:07:56+02:00",
+        "position": 1,
+        "updated_at": "2026-05-21T16:08:00+02:00",
+        "product_id": 10944388301146,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/CollagenDNApost4.png?v=1779372480",
+        "width": 1088,
+        "height": 1088
+      },
+      {
+        "id": 72490056253786,
+        "created_at": "2026-05-21T16:07:56+02:00",
+        "position": 2,
+        "updated_at": "2026-05-21T16:08:00+02:00",
+        "product_id": 10944388301146,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/COLLAGENTHREADBariyerOnar_c_JelI_cp_3.png?v=1779372480",
+        "width": 1792,
+        "height": 1792
+      },
+      {
+        "id": 72490056188250,
+        "created_at": "2026-05-21T16:07:56+02:00",
+        "position": 3,
+        "updated_at": "2026-05-21T16:08:00+02:00",
+        "product_id": 10944388301146,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/COLLAGENTHREADBariyerOnar_c_JelI_cp_1.jpg?v=1779372480",
+        "width": 3488,
+        "height": 3488
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10941736550746,
+    "title": "MESO SHINE Revitalizing Serum (B2B)",
+    "handle": "meso-shine-revitalizing-serum-b2b",
+    "body_html": "<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Enriched with peptide complexes, fermented actives, niacinamide, and hyaluronic acid derivatives, this intensive mesotherapy care serum helps support skin revitalization, improve the appearance of uneven tone, and promote a brighter-looking complexion.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Its multi-functional active complex helps support the skin barrier while contributing to the maintenance of skin elasticity. With regular use, it helps promote a smoother, more vibrant, and more refined skin appearance.</span></p>",
+    "published_at": "2026-07-28T21:07:12+02:00",
+    "created_at": "2026-07-25T04:12:59+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54473399730522,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "216.00",
+        "grams": 3000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10941736550746,
+        "created_at": "2026-07-25T04:12:59+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72489992028506,
+        "created_at": "2026-05-21T16:04:45+02:00",
+        "position": 1,
+        "updated_at": "2026-05-21T16:04:48+02:00",
+        "product_id": 10941736550746,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/MESOSHINECanland_r_c_Serum_2.jpg?v=1779372288",
+        "width": 718,
+        "height": 718
+      },
+      {
+        "id": 72489991995738,
+        "created_at": "2026-05-21T16:04:45+02:00",
+        "position": 2,
+        "updated_at": "2026-05-21T16:04:51+02:00",
+        "product_id": 10941736550746,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/MESOSHINESerum_3_3ada7b6e-2661-4197-9de2-3d1aba9cf5ef.png?v=1779372291",
+        "width": 3584,
+        "height": 3584
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10944384467290,
+    "title": "MESO SHINE GOLD Illuminating Serum (B2B)",
+    "handle": "meso-shine-gold-illuminating-serum-b2b",
+    "body_html": "<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Enriched with a multi-peptide complex, niacinamide, and hyaluronic acid derivatives, this intensive mesotherapy care serum helps promote a more even-looking skin tone, improved elasticity, and a radiant complexion.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Its advanced active complex supports the skin barrier and moisture balance, while gold particles help enhance the skin’s natural glow and vitality.</span></p>",
+    "published_at": "2026-07-28T21:03:49+02:00",
+    "created_at": "2026-07-28T21:02:58+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54483218694490,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "price": "216.00",
+        "grams": 3000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10944384467290,
+        "created_at": "2026-07-28T21:02:58+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72489926295898,
+        "created_at": "2026-05-21T16:00:02+02:00",
+        "position": 1,
+        "updated_at": "2026-05-21T16:00:09+02:00",
+        "product_id": 10944384467290,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/MESOSHINESerum_3.png?v=1779372009",
+        "width": 3584,
+        "height": 3584
+      },
+      {
+        "id": 72489926263130,
+        "created_at": "2026-05-21T16:00:02+02:00",
+        "position": 2,
+        "updated_at": "2026-05-21T16:00:07+02:00",
+        "product_id": 10944384467290,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/MESOSHINEGOLDAyd_nlat_c_Serum_2.jpg?v=1779372007",
+        "width": 4487,
+        "height": 4487
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10944300351834,
+    "title": "COLLAGEN Renewing Serum",
+    "handle": "collagen-renewing-serum",
+    "body_html": "<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Developed to support skin elasticity and help reduce the appearance of visible signs of aging, this serum contributes to the protection of the skin’s collagen structure.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Its lightweight, fast-absorbing texture helps maintain the skin’s moisture balance without leaving a heavy feeling on the skin. With regular use, it helps promote a firmer, plumper, and smoother-looking complexion.</span></p>",
+    "published_at": "2026-07-28T20:19:21+02:00",
+    "created_at": "2026-07-28T20:09:23+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [
+      "expert-only"
+    ],
+    "variants": [
+      {
+        "id": 54482677563738,
+        "title": "All ages",
+        "option1": "All ages",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "0.00",
+        "grams": 3500,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10944300351834,
+        "created_at": "2026-07-28T20:09:23+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72490114744666,
+        "created_at": "2026-05-21T16:12:22+02:00",
+        "position": 1,
+        "updated_at": "2026-05-21T16:12:25+02:00",
+        "product_id": 10944300351834,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/COLLAGENYenileyiciSerum_2.jpg?v=1779372745",
+        "width": 4500,
+        "height": 4500
+      }
+    ],
+    "options": [
+      {
+        "name": "Altersgruppe",
+        "position": 1,
+        "values": [
+          "All ages"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10941736649050,
+    "title": "40 Deep Peeling Serum (B2B)",
+    "handle": "40-deep-peeling-serum-b2b",
+    "body_html": "<p><span dir=\"auto\">This peeling serum, developed to cleanse the skin and unclog pores simultaneously, gently cleanses the skin with a combination of AHA and BHA. Its balanced formula, containing 10% AHA and 2% BHA, helps remove dead cells and cleanse pores. It supports a smoother, more balanced, and refined appearance of the skin texture.</span></p>",
+    "published_at": "2026-07-25T15:07:09+02:00",
+    "created_at": "2026-07-25T04:13:52+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54537212690778,
+        "title": "30ml",
+        "option1": "30ml",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "35.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10941736649050,
+        "created_at": "2026-08-08T12:02:20+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72152246976858,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T11:40:45+02:00",
+        "product_id": 10941736649050,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu-2306d_abea93e8-b2cb-466b-a4cd-74e3fabbe6b4.jpg?v=1777974045",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72152246911322,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T11:40:44+02:00",
+        "product_id": 10941736649050,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu-9f36-7_ed7e0790-6a72-4a92-8c7e-c30bdd583cf2.jpg?v=1777974044",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152247009626,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T11:40:44+02:00",
+        "product_id": 10941736649050,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu-b147b1_5b350de5-311a-4f86-9cf3-8ac51399ba84.jpg?v=1777974044",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152247042394,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T11:40:45+02:00",
+        "product_id": 10941736649050,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu--be099_ef100b68-73ca-430e-8f8b-37ce66dfaf10.jpg?v=1777974045",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152246878554,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T11:40:45+02:00",
+        "product_id": 10941736649050,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu-8-8699_f5f4fe0b-479d-4255-9e97-deb66f92efed.jpg?v=1777974045",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152246944090,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T11:40:44+02:00",
+        "product_id": 10941736649050,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu-562f41_e0d567a8-6a07-46e9-9832-185e221c2d0f.jpg?v=1777974044",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Volume",
+        "position": 1,
+        "values": [
+          "30ml"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10941737894234,
+    "title": "45 Brightening Niacinamide Serum (B2B)",
+    "handle": "45-brightening-niacinamide-serum-b2b",
+    "body_html": "<p><span>This intensive serum, containing 15% Niacinamide (Vitamin B3) and 5% Glycolic Acid, targets uneven skin tone, pigment spots, and the appearance of enlarged pores. Its gentle exfoliating formula supports skin renewal, helping to create a smoother, more balanced, and radiant complexion. It also helps maintain sebum balance.</span></p>",
+    "published_at": "2026-07-25T15:06:27+02:00",
+    "created_at": "2026-07-25T04:38:01+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54473408119130,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "35.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10941737894234,
+        "created_at": "2026-07-25T04:38:01+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72155110310234,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T15:19:28+02:00",
+        "product_id": 10941737894234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum-b39d65.jpg?v=1777987168",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72155110277466,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T15:19:28+02:00",
+        "product_id": 10941737894234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum-9d9-4c.jpg?v=1777987168",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155110244698,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T15:19:28+02:00",
+        "product_id": 10941737894234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum-03-772.jpg?v=1777987168",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155110211930,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T15:19:28+02:00",
+        "product_id": 10941737894234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum--e962e.jpg?v=1777987168",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155110179162,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T15:19:28+02:00",
+        "product_id": 10941737894234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum-3-83f3.jpg?v=1777987168",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155110146394,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T15:19:29+02:00",
+        "product_id": 10941737894234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum-024-43.jpg?v=1777987169",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10941737795930,
+    "title": "44 Regenerating Retinol Serum (B2B)",
+    "handle": "44-regenerating-retinol-serum-b2b",
+    "body_html": "<p><span>This intensive care serum, developed to support the skin's renewal process overnight, helps to balance skin appearance with its formula containing pure retinol and vitamin E. Thanks to its water-free concentrated structure, it is effectively absorbed by the skin. With regular use, it helps the skin texture look smoother, more balanced, and more refined.</span></p>",
+    "published_at": "2026-07-25T15:05:33+02:00",
+    "created_at": "2026-07-25T04:37:31+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54537226191194,
+        "title": "30ml",
+        "option1": "30ml",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "35.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10941737795930,
+        "created_at": "2026-08-08T12:08:57+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72154961019226,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10941737795930,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu-b5a1-7.jpg?v=1777986454",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72154960986458,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10941737795930,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu-3dfe00_1.jpg?v=1777986454",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960953690,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10941737795930,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu--ad13-_1.jpg?v=1777986454",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960920922,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T15:07:35+02:00",
+        "product_id": 10941737795930,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu--9bcf-_1.jpg?v=1777986455",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960888154,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10941737795930,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu-2cc-4d_1.jpg?v=1777986454",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960855386,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10941737795930,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu-c7-873_1.jpg?v=1777986454",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960822618,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 7,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10941737795930,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu--d5478_1.jpg?v=1777986454",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960789850,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 8,
+        "updated_at": "2026-05-05T15:07:33+02:00",
+        "product_id": 10941737795930,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu--fcd5-_1.jpg?v=1777986453",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Volume",
+        "position": 1,
+        "values": [
+          "30ml"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10941737861466,
+    "title": "47 Brightening Vitamin C Serum (B2B)",
+    "handle": "47-brightening-vitamin-c-serum-b2b",
+    "body_html": "<p><span>Developed to brighten skin's appearance and support it against environmental effects, this serum, with its formula containing 10% stabilized Vitamin C, helps to balance skin tone. Thanks to its antioxidant effect, it helps protect the skin against free radicals. With regular use, it helps the skin look more vibrant, clearer, and more balanced.</span></p>",
+    "published_at": "2026-07-25T15:04:31+02:00",
+    "created_at": "2026-07-25T04:37:51+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54473408086362,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "35.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10941737861466,
+        "created_at": "2026-07-25T04:37:51+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72155088879962,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T15:17:23+02:00",
+        "product_id": 10941737861466,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serum-f0a-5f.jpg?v=1777987043",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72155088847194,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T15:17:23+02:00",
+        "product_id": 10941737861466,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu-012175_1.jpg?v=1777987043",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155088814426,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T15:17:22+02:00",
+        "product_id": 10941737861466,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu-4811-9_1.jpg?v=1777987042",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155088781658,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T15:17:23+02:00",
+        "product_id": 10941737861466,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu-62a-a0_1.jpg?v=1777987043",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155088748890,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T15:17:22+02:00",
+        "product_id": 10941737861466,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu-669d5c_1.jpg?v=1777987042",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155088716122,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T15:17:23+02:00",
+        "product_id": 10941737861466,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu--4538-_1.jpg?v=1777987043",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155088683354,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 7,
+        "updated_at": "2026-05-05T15:17:22+02:00",
+        "product_id": 10941737861466,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu-c-4d6d_1.jpg?v=1777987042",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10941737697626,
+    "title": "SucraEx Barrier Repair Cream (B2B)",
+    "handle": "sucraex-barrier-repair-cream-b2b",
+    "body_html": "<div class=\"MiddleList\">\n<div class=\"Formline BorderNone OnYaziContent\" id=\"divOnyazi\"><span class=\"left_line teksatir\"><span><span dir=\"auto\">Developed to support the skin barrier and balance sensitivity, this moisturizing cream helps soothe and strengthen the skin by providing intense hydration.</span><br><span dir=\"auto\">Despite its rich composition, its light and comfortable texture allows for easy absorption. Especially effective for skin with high hydration needs and sensitivity, it contributes to a more balanced, smoother, and comfortable appearance.</span></span></span></div>\n</div>\n<div class=\"BottomList\">\n<div class=\"ProductIcon hidden-phone\">\n<div class=\"FiyatHaberVer\">\n<a id=\"aFiyatAlarmEkleBtn\" class=\"tipL\" data-action=\"1\" title=\"Notify me when the price drops.\" data-original-title=\"Fiyat Düşünce Haber Ver\"></a>\n<div class=\"boxIcon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16.89\" height=\"17.914\" viewbox=\"0 0 16.89 17.914\"><path id=\"Union_3\" data-name=\"Union 3\" d=\"M-5963.635,17.414h-14.34A1.028,1.028,0,0,1-5979,16.39v-2.05a1.028,1.028,0,0,1,1.025-1.023,1.027,1.027,0,0,1,1.025,1.023v1.025h12.292V14.341a1.027,1.027,0,0,1,1.023-1.023,1.027,1.027,0,0,1,1.025,1.023v2.05a1.027,1.027,0,0,1-1.025,1.023Zm-7.764-5.306-4.1-2.889a1.026,1.026,0,0,1-.246-1.424,1.02,1.02,0,0,1,.667-.42,1.016,1.016,0,0,1,.768.174l2.481,1.734c0-.021,0-.042,0-.064V1.025A1.027,1.027,0,0,1-5970.8,0a1.027,1.027,0,0,1,1.023,1.025v8.2l2.458-1.852a1.027,1.027,0,0,1,1.435.206,1.025,1.025,0,0,1-.2,1.433l-4.1,3.073a1.027,1.027,0,0,1-.614.206A1.031,1.031,0,0,1-5971.4,12.108Z\" transform=\"translate(5979.25 0.25)\" fill=\"#231f20\" stroke=\"#fff\" stroke-width=\"0.5\"></path></svg></div>\n</div>\n</div>\n</div>",
+    "published_at": "2026-07-25T15:01:02+02:00",
+    "created_at": "2026-07-25T04:37:09+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54473407889754,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "31.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10941737697626,
+        "created_at": "2026-07-25T04:37:09+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72154676396378,
+        "created_at": "2026-05-05T14:47:29+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T14:47:31+02:00",
+        "product_id": 10941737697626,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/sucraex-bariyer-onarici-krem-1b1-d6_1.jpg?v=1777985251",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72154676363610,
+        "created_at": "2026-05-05T14:47:29+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T14:47:31+02:00",
+        "product_id": 10941737697626,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/sucraex-bariyer-onarici-krem-f-82d1_1.jpg?v=1777985251",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154676330842,
+        "created_at": "2026-05-05T14:47:29+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T14:47:31+02:00",
+        "product_id": 10941737697626,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/sucraex-bariyer-onarici-krem-bc2-ea_1.jpg?v=1777985251",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154676298074,
+        "created_at": "2026-05-05T14:47:29+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T14:47:31+02:00",
+        "product_id": 10941737697626,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/sucraex-bariyer-onarici-krem-988-97_1.jpg?v=1777985251",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154676265306,
+        "created_at": "2026-05-05T14:47:29+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T14:47:31+02:00",
+        "product_id": 10941737697626,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/sucraex-bariyer-onarici-krem-b4-b27_1.jpg?v=1777985251",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154676232538,
+        "created_at": "2026-05-05T14:47:29+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T14:47:32+02:00",
+        "product_id": 10941737697626,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/sucraex-bariyer-onarici-krem--8d87a_1.jpg?v=1777985252",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10942021206362,
+    "title": "Lumea SPF50 Sunscreen Cream (B2B)",
+    "handle": "lumea-spf50-sunscreen-cream-b2b",
+    "body_html": "<p><span>This broad-spectrum sunscreen, developed to protect skin from the harmful effects of the sun and support it against environmental factors, provides an effective barrier against UVA and UVB rays with SPF 50+ protection. Its lightweight and comfortable texture allows for application without feeling heavy on the skin. With regular use, it contributes to a more balanced, vibrant, and protected appearance of the skin.</span></p>",
+    "published_at": "2026-07-25T14:54:53+02:00",
+    "created_at": "2026-07-25T14:53:35+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54474011672922,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "30.00",
+        "grams": 1500,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10942021206362,
+        "created_at": "2026-07-25T14:53:36+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72154871431514,
+        "created_at": "2026-05-05T15:01:19+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T15:01:22+02:00",
+        "product_id": 10942021206362,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/lumea-anti-age-gunes-koruyucu-spf-50-cd-a41_1.jpg?v=1777986082",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72154871398746,
+        "created_at": "2026-05-05T15:01:19+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T15:01:22+02:00",
+        "product_id": 10942021206362,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/lumea-anti-age-gunes-koruyucu-spf-50-9a9f-4_1.jpg?v=1777986082",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154871365978,
+        "created_at": "2026-05-05T15:01:19+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T15:01:22+02:00",
+        "product_id": 10942021206362,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/lumea-anti-age-gunes-koruyucu-spf-50-ea-411_1.jpg?v=1777986082",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154871333210,
+        "created_at": "2026-05-05T15:01:19+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T15:01:23+02:00",
+        "product_id": 10942021206362,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/lumea-anti-age-gunes-koruyucu-spf-50-06bff-_1.jpg?v=1777986083",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154871300442,
+        "created_at": "2026-05-05T15:01:19+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T15:01:22+02:00",
+        "product_id": 10942021206362,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/lumea-anti-age-gunes-koruyucu-spf-50-7ee4b8_1.jpg?v=1777986082",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154871267674,
+        "created_at": "2026-05-05T15:01:19+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T15:01:23+02:00",
+        "product_id": 10942021206362,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/lumea-anti-age-gunes-koruyucu-spf-50-70-41b_1.jpg?v=1777986083",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10941734519130,
+    "title": "German Lift with collagen thread (Box)",
+    "handle": "german-lift-with-collagen-thread-box",
+    "body_html": "<p><strong>The Box Includes:</strong></p>\n<ul>\n<li>\n<strong>1 Kit of Collagen Threads</strong> (25 applications)</li>\n<li>\n<strong>1 Stem Cell Serum</strong> (25 applications)</li>\n<li>\n<strong>1 Vial Each</strong> of Meso Shine DS10 and DS11</li>\n<li>\n<strong>Blue Series<span> </span></strong>(360 MOISTURIZER FOR NORMAL AND DRY SKIN, HYDRO TONER FOR NORMAL AND DRY SKIN, PH BALANCED MOUSE CLEANSER FOR NORMAL AND DRY SKIN)</li>\n<li><strong>Fruit Peeling</strong></li>\n<li><strong>SucraEx Cell</strong></li>\n<li><strong>Soft Peeling</strong></li>\n<li>\n<strong>DS10</strong> – 1 pack (10 vials, approx. 40 applications)</li>\n<li>\n<strong>DS11</strong> – 1 pack (10 vials, approx. 40 applications)</li>\n<li><strong>Bonus Acne Technique</strong></li>\n<li><strong>8 Serums</strong></li>\n<li><strong>Teenager Formula</strong></li>\n<li><strong>Moisturizer</strong></li>\n<li><strong>3 Bonus Trainings:</strong></li>\n</ul>\n<p><strong>BONUS:<br></strong>- DS Acne-Pore Skin Care<br>- DS Teenager Skin Care<br>- DS Mouisture Theraphy</p>",
+    "published_at": "2026-07-25T03:58:30+02:00",
+    "created_at": "2026-07-25T03:56:02+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "Training",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54473387901274,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": false,
+        "featured_image": null,
+        "available": true,
+        "price": "571.00",
+        "grams": 3000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10941734519130,
+        "created_at": "2026-07-25T03:56:02+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 73873148936538,
+        "created_at": "2026-07-24T22:10:12+02:00",
+        "position": 1,
+        "updated_at": "2026-07-24T22:10:15+02:00",
+        "product_id": 10941734519130,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/Collagen_Thread.jpg?v=1784923815",
+        "width": 1206,
+        "height": 1776
+      },
+      {
+        "id": 73884253749594,
+        "created_at": "2026-07-25T17:56:47+02:00",
+        "position": 2,
+        "updated_at": "2026-07-25T17:56:51+02:00",
+        "product_id": 10941734519130,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/CollagenThread_Picture1.png?v=1784995011",
+        "width": 1023,
+        "height": 1537
+      },
+      {
+        "id": 73884263743834,
+        "created_at": "2026-07-25T18:00:04+02:00",
+        "position": 3,
+        "updated_at": "2026-07-25T18:00:09+02:00",
+        "product_id": 10941734519130,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/CollagenThread_Picture2.png?v=1784995209",
+        "width": 1023,
+        "height": 1537
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10941734453594,
+    "title": "Korean Plump™️ Expert Training (3 × HYA THREAD package) (B2B)",
+    "handle": "korean-plump™️-expert-training-3-hya-thread-package-b2b",
+    "body_html": "<p class=\"PDq2pG_selectionAnchorContainer\"><strong>Experience the next generation of Korean beauty innovation – exclusively from DS V-LINE.</strong><span class=\"PDq2pG_selectionAnchor\"></span></p>\n<p>The <strong>Korean Plump™️ Method</strong> combines advanced, non-invasive techniques to enhance lip volume naturally while restoring skin hydration, elasticity, and a youthful, radiant appearance.</p>\n<p><meta charset=\"utf-8\"><span><strong>included in the product:<br></strong>3 × HYA THREAD package <meta charset=\"utf-8\">(Treatment can be performed on 23 customers)<br><meta charset=\"utf-8\"></span></p>\n<p>✔ Free training included<br>✔ Certificate included<span></span></p>",
+    "published_at": "2026-07-25T03:53:22+02:00",
+    "created_at": "2026-07-25T03:53:21+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "Training",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54473387344218,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": false,
+        "featured_image": null,
+        "available": true,
+        "price": "471.00",
+        "grams": 2500,
+        "compare_at_price": "492.00",
+        "position": 1,
+        "product_id": 10941734453594,
+        "created_at": "2026-07-25T03:53:21+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 73873246060890,
+        "created_at": "2026-07-24T22:26:53+02:00",
+        "position": 1,
+        "updated_at": "2026-07-24T22:26:56+02:00",
+        "product_id": 10941734453594,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/IMG_7704.jpg?v=1784924816",
+        "width": 1206,
+        "height": 849
+      },
+      {
+        "id": 72490096984410,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 2,
+        "updated_at": "2026-05-21T16:11:18+02:00",
+        "product_id": 10941734453594,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_6.png?v=1779372678",
+        "width": 1792,
+        "height": 1792
+      },
+      {
+        "id": 72490096853338,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 3,
+        "updated_at": "2026-05-21T16:11:17+02:00",
+        "product_id": 10941734453594,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_1.jpg?v=1779372677",
+        "width": 1536,
+        "height": 1536
+      },
+      {
+        "id": 72490097017178,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 4,
+        "updated_at": "2026-05-21T16:11:19+02:00",
+        "product_id": 10941734453594,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_5.png?v=1779372679",
+        "width": 1792,
+        "height": 1792
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10939996143962,
+    "title": "41 Eye Contour Rejuvenating Retinol Serum (B2B)",
+    "handle": "41-eye-contour-rejuvenating-retinol-serum-kopie",
+    "body_html": "<p><span dir=\"auto\">Developed to support the delicate structure of the eye area, this serum, with its bakuchiol-containing formula, con</span><span dir=\"auto\">tributes to</span></p>\n<p><span class=\"left_line teksatir\"><span><span dir=\"auto\">a more balanced and smoother appearance of the eye contour. Bakuchiol, known for its retinol-like effects, offers comfortable use around the eyes thanks to its gentle texture. With regular use, it helps the eye contour look more vibrant, brighter, and more refined.</span></span></span></p>\n<div class=\"BottomList\">\n<div class=\"ProductIcon hidden-phone\">\n<div class=\"FiyatHaberVer\">\n<a id=\"aFiyatAlarmEkleBtn\" class=\"tipL\" data-action=\"1\" title=\"Notify me when the price drops.\" data-original-title=\"Fiyat Düşünce Haber Ver\"></a>\n<div class=\"boxIcon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16.89\" height=\"17.914\" viewbox=\"0 0 16.89 17.914\"><path id=\"Union_3\" data-name=\"Union 3\" d=\"M-5963.635,17.414h-14.34A1.028,1.028,0,0,1-5979,16.39v-2.05a1.028,1.028,0,0,1,1.025-1.023,1.027,1.027,0,0,1,1.025,1.023v1.025h12.292V14.341a1.027,1.027,0,0,1,1.023-1.023,1.027,1.027,0,0,1,1.025,1.023v2.05a1.027,1.027,0,0,1-1.025,1.023Zm-7.764-5.306-4.1-2.889a1.026,1.026,0,0,1-.246-1.424,1.02,1.02,0,0,1,.667-.42,1.016,1.016,0,0,1,.768.174l2.481,1.734c0-.021,0-.042,0-.064V1.025A1.027,1.027,0,0,1-5970.8,0a1.027,1.027,0,0,1,1.023,1.025v8.2l2.458-1.852a1.027,1.027,0,0,1,1.435.206,1.025,1.025,0,0,1-.2,1.433l-4.1,3.073a1.027,1.027,0,0,1-.614.206A1.031,1.031,0,0,1-5971.4,12.108Z\" transform=\"translate(5979.25 0.25)\" fill=\"#231f20\" stroke=\"#fff\" stroke-width=\"0.5\"></path></svg></div>\n</div>\n</div>\n</div>",
+    "published_at": "2026-07-23T20:13:37+02:00",
+    "created_at": "2026-07-23T20:13:37+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "Professional",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54537215672666,
+        "title": "30ml",
+        "option1": "30ml",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "40.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10939996143962,
+        "created_at": "2026-08-08T12:04:16+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72154702512474,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T14:50:17+02:00",
+        "product_id": 10939996143962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu-c71967_1.jpg?v=1777985417",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72154702479706,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T14:50:17+02:00",
+        "product_id": 10939996143962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu-f63-4e_1.jpg?v=1777985417",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154702446938,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T14:50:17+02:00",
+        "product_id": 10939996143962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu-3a1-e9_1.jpg?v=1777985417",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154702414170,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T14:50:17+02:00",
+        "product_id": 10939996143962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu--276f-_1.jpg?v=1777985417",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154702381402,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T14:50:17+02:00",
+        "product_id": 10939996143962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu-a-d12b_1.jpg?v=1777985417",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154702348634,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T14:50:18+02:00",
+        "product_id": 10939996143962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu-3491a8_1.jpg?v=1777985418",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Volume",
+        "position": 1,
+        "values": [
+          "30ml"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10161714266458,
+    "title": "Power Collagen Skin Care Serum (50ml) (B2B)",
+    "handle": "collagen-skin-care-stemcell-serum",
+    "body_html": "<div>\n<span data-canva-clipboard=\"ewAiAGEAIgA6ADUALAAiAGgAIgA6ACIAdwB3AHcALgBjAGEAbgB2AGEALgBjAG8AbQAiACwAIgBjACIAOgAiAEQAQQBHAGkAUwBLAGYAeABzAFIAdwAiACwAIgBpACIAOgAiAGIAMQA4AGwAVgBCAF8ARwBUADMAYwBuADMAbABfADEAbgB0ADYANQBBAGcAIgAsACIAYgAiADoAMQA3ADQANQA0ADIANwAyADQANwA1ADUANQAsACIAQQA/ACIAOgAiAEIAIgAsACIAQQAiADoAWwB7ACIAQQAiADoAMwA4ADkALgAwADMANAAwADAAMQA4ADcANAA5ADkAOQA5ADQALAAiAEIAIgA6ADMANAAwAC4AMwA5ADQANQAyADUAOAAwADMAMwA0ADEANwAsACIARAAiADoAMQA1ADQALgAxADMAMgA5ADkAMgAzADMAMAA2ADYAMwA0ACwAIgBDACIAOgAxADEANwAuADkAOQA5ADkAOQA5ADkAOQA5ADkAOQA5ADkAOQAsACIAQQA/ACIAOgAiAEsAIgAsACIAYQAiADoAewAiAEEAIgA6AFsAewAiAEEAPwAiADoAIgBBACIALAAiAEEAIgA6ACIARABpAGUAIABEAFMAIABWAC0ATABJAE4ARQAgAEsAbwBsAGwAYQBnAGUAbgBmAOQAZABlAG4AIABzAGkAbgBkACAAZQBpAG4AZQAgAGgAbwBjAGgAdwBpAHIAawBzAGEAbQBlACAAQQBuAHQAaQAtAEEAZwBpAG4AZwAtAEkAbgBuAG8AdgBhAHQAaQBvAG4ALAAgAGQAaQBlACAAZABlAHIAIABIAGEAdQB0ACAAcwB0AHIAYQBmAGYAZQBuAGQAZQAsACAAcgBlAGcAZQBuAGUAcgBpAGUAcgBlAG4AZABlACAAdQBuAGQAIABpAG4AdABlAG4AcwBpAHYAIABwAGYAbABlAGcAZQBuAGQAZQAgAFcAaQByAGsAcwB0AG8AZgBmAGUAIABsAGkAZQBmAGUAcgB0AC4AIABBAG4AZwBlAHIAZQBpAGMAaABlAHIAdAAgAG0AaQB0ACAAUwBlAGkAZABlAG4AZQB4AHQAcgBhAGsAdAAsACAASwBvAGwAbABhAGcAZQBuACAAdQBuAGQAIABUAHIAaQBwAGUAcAB0AGkAZAAtADEALAAgAGYA9gByAGQAZQByAG4AIABzAGkAZQAgAGQAaQBlACAASABhAHUAdABlAGwAYQBzAHQAaQB6AGkAdADkAHQALAAgAHIAZQBkAHUAegBpAGUAcgBlAG4AIABmAGUAaQBuAGUAIABMAGkAbgBpAGUAbgAgAHUAbgBkACAAdQBuAHQAZQByAHMAdAD8AHQAegBlAG4AIABkAGkAZQAgAG4AYQB0APwAcgBsAGkAYwBoAGUAIABLAG8AbABsAGEAZwBlAG4AcAByAG8AZAB1AGsAdABpAG8AbgAuACAAQwBlAG4AdABlAGwAbABhACAAQQBzAGkAYQB0AGkAYwBhAC0AIAB1AG4AZAAgAFMAYQBsAGEAbgBnAGEAbgBlAG4AbgBlAHMAdAAtAEUAeAB0AHIAYQBrAHQAIABiAGUAcgB1AGgAaQBnAGUAbgAgAGQAaQBlACAASABhAHUAdAAgAHUAbgBkACAAcwBwAGUAbgBkAGUAbgAgAHQAaQBlAGYAZQBuAHcAaQByAGsAcwBhAG0AZQAgAEYAZQB1AGMAaAB0AGkAZwBrAGUAaQB0AC4AIABEAGkAZQAgAEYA5ABkAGUAbgAgAGwA9gBzAGUAbgAgAHMAaQBjAGgAIABiAGUAaQAgAGQAZQByACAAQQBuAHcAZQBuAGQAdQBuAGcAIABhAHUAZgAgAHUAbgBkACAAZQBuAHQAZgBhAGwAdABlAG4AIABpAGgAcgBlACAAdgBvAGwAbABlACAAVwBpAHIAawB1AG4AZwAsACAAdQBtACAAZABpAGUAIABIAGEAdQB0ACAAZwBsAGEAdAB0AGUAcgAsACAAZgBlAHMAdABlAHIAIAB1AG4AZAAgAGoAdQBnAGUAbgBkAGwAaQBjAGgAZQByACAAZQByAHMAYwBoAGUAaQBuAGUAbgAgAHoAdQAgAGwAYQBzAHMAZQBuAC4AXABuACIAfQBdACwAIgBCACIAOgBbAHsAIgBBAD8AIgA6ACIAQQAiACwAIgBBACIAOgB7ACIAZgBvAG4AdAAtAGYAYQBtAGkAbAB5ACIAOgB7ACIAQgAiADoAIgBZAEEARgBjAGYAaABkAE8AbwBHAGsALAAwACIAfQAsACIAdABlAHgAdAAtAGEAbABpAGcAbgAiADoAewAiAEIAIgA6ACIAagB1AHMAdABpAGYAeQAiAH0ALAAiAGMAbwBsAG8AcgAiADoAewAiAEIAIgA6ACIAIwAwADkAMABmADEAMAAiAH0ALAAiAGwAZQBhAGQAaQBuAGcAIgA6AHsAIgBCACIAOgAiADEANQAwADAALgAwACIAfQAsACIAZgBvAG4AdAAtAHMAaQB6AGUAIgA6AHsAIgBCACIAOgAiADEAMgAuADAAIgB9AH0AfQAsAHsAIgBBAD8AIgA6ACIAQgAiACwAIgBBACIAOgA2AH0ALAB7ACIAQQA/ACIAOgAiAEEAIgAsACIAQQAiADoAewAiAHQAcgBhAGMAawBpAG4AZwAiADoAewAiAEIAIgA6ACIAMAAuADAAIgB9ACwAIgBkAGkAcgBlAGMAdABpAG8AbgAiADoAewAiAEIAIgA6ACIAbAB0AHIAIgB9ACwAIgBsAGkAcwB0AC0AbQBhAHIAawBlAHIAIgA6AHsAIgBCACIAOgAiAG4AbwBuAGUAIgB9ACwAIgBoAGUAYQBkAC0AaQBuAGQAZQBuAHQAIgA6AHsAIgBCACIAOgAiADAALgAwACIAfQAsACIAbABpAHMAdAAtAGwAZQB2AGUAbAAiADoAewAiAEIAIgA6ACIAMAAuADAAIgB9AH0AfQAsAHsAIgBBAD8AIgA6ACIAQgAiACwAIgBBACIAOgA1ADYAOAB9ACwAewAiAEEAPwAiADoAIgBBACIALAAiAEEAIgA6AHsAIgB0AHIAYQBjAGsAaQBuAGcAIgA6AHsAfQAsACIAdABlAHgAdAAtAGEAbABpAGcAbgAiADoAewB9ACwAIgBsAGkAcwB0AC0AbQBhAHIAawBlAHIAIgA6AHsAfQAsACIAYwBvAGwAbwByACIAOgB7AH0ALAAiAGwAaQBzAHQALQBsAGUAdgBlAGwAIgA6AHsAfQAsACIAbABlAGEAZABpAG4AZwAiADoAewB9ACwAIgBmAG8AbgB0AC0AcwBpAHoAZQAiADoAewB9ACwAIgBmAG8AbgB0AC0AZgBhAG0AaQBsAHkAIgA6AHsAfQAsACIAZABpAHIAZQBjAHQAaQBvAG4AIgA6AHsAfQAsACIAaABlAGEAZAAtAGkAbgBkAGUAbgB0ACIAOgB7AH0AfQB9AF0AfQAsACIAYgAiADoAewAiAEEAIgA6AFsANQAxACwANAA4ACwANAA5ACwANQA0ACwANQA3ACwANAA1ACwANAAzACwANAA2ACwANQAzACwANQAyACwANQA0ACwAMgAyAF0AfQAsACIAZAAiADoAIgBBACIALAAiAGUAIgA6ADIANwA3AC4ANAAzADkAMwA4ADYAMQA5ADUAMQA5ADQAMQAsACIAZgAiADoAMgAxADIALgA0ACwAIgBnACIAOgBmAGEAbABzAGUALAAiAGgAIgA6ACIAQQAiAH0AXQAsACIAQgAiADoANQA5ADQALAAiAEMAIgA6ADgANAAxAH0A\"></span>\n<div>\n<span data-canva-clipboard=\"ewAiAGEAIgA6ADUALAAiAGgAIgA6ACIAdwB3AHcALgBjAGEAbgB2AGEALgBjAG8AbQAiACwAIgBjACIAOgAiAEQAQQBHAGkAUwBLAGYAeABzAFIAdwAiACwAIgBpACIAOgAiAGIAMQA4AGwAVgBCAF8ARwBUADMAYwBuADMAbABfADEAbgB0ADYANQBBAGcAIgAsACIAYgAiADoAMQA3ADQANQA0ADIANwAyADQANwA1ADUANQAsACIAQQA/ACIAOgAiAEIAIgAsACIAQQAiADoAWwB7ACIAQQAiADoANgAxADkALgA1ADgANgA3ADcAMAA0ADgAOAAzADAANQA1ACwAIgBCACIAOgAzADMANwAuADkAOAA5ADIAMQAyADAANgA0ADIAMgAyADgALAAiAEQAIgA6ADEANQA2AC4ANQAzADgAMwAwADYAMAA2ADkANwA4ADIAMwAyACwAIgBDACIAOgA1ADgALgAwADAAMAAwADAAMAAwADAAMAAwADAAMAAwADEALAAiAEEAPwAiADoAIgBLACIALAAiAGEAIgA6AHsAIgBBACIAOgBbAHsAIgBBAD8AIgA6ACIAQQAiACwAIgBBACIAOgAiAEQAYQBzACAAUwB0AGUAbQAgAEMAZQBsAGwAIABDAG8AbABsAGEAZwBlAG4AIABTAGUAcgB1AG0AIAB2AG8AbgAgAEQAUwAgAFYALQBMAEkATgBFACAAawBvAG0AYgBpAG4AaQBlAHIAdAAgAEcAaQBuAHMAZQBuAGcALAAgAEsAbwBsAGwAYQBnAGUAbgAgAHUAbgBkACAASAB5AGEAbAB1AHIAbwBuAHMA5AB1AHIAZQAsACAAdQBtACAAZABpAGUAIABIAGEAdQB0ACAAegB1ACAAcgBlAGcAZQBuAGUAcgBpAGUAcgBlAG4ALAAgAHoAdQAgAHMAdAByAGEAZgBmAGUAbgAgAHUAbgBkACAAaQBuAHQAZQBuAHMAaQB2ACAAbQBpAHQAIABGAGUAdQBjAGgAdABpAGcAawBlAGkAdAAgAHoAdQAgAHYAZQByAHMAbwByAGcAZQBuAC4AIABQAGUAcAB0AGkAZABlACAAdQBuAGQAIABQAGYAbABhAG4AegBlAG4AZQB4AHQAcgBhAGsAdABlACAAZgD2AHIAZABlAHIAbgAgAGQAaQBlACAAWgBlAGwAbABlAHIAbgBlAHUAZQByAHUAbgBnACAAdQBuAGQAIABzAHQA5AByAGsAZQBuACAAZABpAGUAIABIAGEAdQB0AGIAYQByAHIAaQBlAHIAZQAuACAARgD8AHIAIABlAGkAbgAgAGcAbABhAHQAdABlAHMALAAgAHMAdAByAGEAaABsAGUAbgBkAGUAcwAgAHUAbgBkACAAagB1AGcAZQBuAGQAbABpAGMAaABlAHMAIABIAGEAdQB0AGIAaQBsAGQALgBcAG4AIgB9AF0ALAAiAEIAIgA6AFsAewAiAEEAPwAiADoAIgBBACIALAAiAEEAIgA6AHsAIgBmAG8AbgB0AC0AZgBhAG0AaQBsAHkAIgA6AHsAIgBCACIAOgAiAFkAQQBGAGMAZgBoAGQATwBvAEcAawAsADAAIgB9ACwAIgB0AGUAeAB0AC0AYQBsAGkAZwBuACIAOgB7ACIAQgAiADoAIgBqAHUAcwB0AGkAZgB5ACIAfQAsACIAYwBvAGwAbwByACIAOgB7ACIAQgAiADoAIgAjADAAOQAwAGYAMQAwACIAfQAsACIAbABlAGEAZABpAG4AZwAiADoAewAiAEIAIgA6ACIAMQA1ADAAMAAuADAAIgB9ACwAIgBmAG8AbgB0AC0AcwBpAHoAZQAiADoAewAiAEIAIgA6ACIAMQAyAC4AMAAiAH0AfQB9ACwAewAiAEEAPwAiADoAIgBCACIALAAiAEEAIgA6ADMAMQA3AH0ALAB7ACIAQQA/ACIAOgAiAEEAIgAsACIAQQAiADoAewAiAHQAcgBhAGMAawBpAG4AZwAiADoAewAiAEIAIgA6ACIAMAAuADAAIgB9ACwAIgBkAGkAcgBlAGMAdABpAG8AbgAiADoAewAiAEIAIgA6ACIAbAB0AHIAIgB9ACwAIgBsAGkAcwB0AC0AbQBhAHIAawBlAHIAIgA6AHsAIgBCACIAOgAiAG4AbwBuAGUAIgB9ACwAIgBoAGUAYQBkAC0AaQBuAGQAZQBuAHQAIgA6AHsAIgBCACIAOgAiADAALgAwACIAfQAsACIAbABpAHMAdAAtAGwAZQB2AGUAbAAiADoAewAiAEIAIgA6ACIAMAAuADAAIgB9AH0AfQAsAHsAIgBBAD8AIgA6ACIAQgAiACwAIgBBACIAOgAxAH0ALAB7ACIAQQA/ACIAOgAiAEEAIgAsACIAQQAiADoAewAiAHQAcgBhAGMAawBpAG4AZwAiADoAewB9ACwAIgB0AGUAeAB0AC0AYQBsAGkAZwBuACIAOgB7AH0ALAAiAGwAaQBzAHQALQBtAGEAcgBrAGUAcgAiADoAewB9ACwAIgBjAG8AbABvAHIAIgA6AHsAfQAsACIAbABpAHMAdAAtAGwAZQB2AGUAbAAiADoAewB9ACwAIgBsAGUAYQBkAGkAbgBnACIAOgB7AH0ALAAiAGYAbwBuAHQALQBzAGkAegBlACIAOgB7AH0ALAAiAGYAbwBuAHQALQBmAGEAbQBpAGwAeQAiADoAewB9ACwAIgBkAGkAcgBlAGMAdABpAG8AbgAiADoAewB9ACwAIgBoAGUAYQBkAC0AaQBuAGQAZQBuAHQAIgA6AHsAfQB9AH0AXQB9ACwAIgBiACIAOgB7ACIAQQAiADoAWwA1ADQALAA1ADIALAA1ADkALAA1ADIALAA1ADMALAA0ADgAXQB9ACwAIgBkACIAOgAiAEEAIgAsACIAZQAiADoAMgA4ADEALgA3ADYAOAA5ADUAMAA5ADIANQA2ADAAOAAyACwAIgBmACIAOgAxADAANAAuADQALAAiAGcAIgA6AGYAYQBsAHMAZQAsACIAaAAiADoAIgBBACIAfQBdACwAIgBCACIAOgA1ADkANAAsACIAQwAiADoAOAA0ADEAfQA=\"></span>\n<div>\n<p data-start=\"80\" data-end=\"391\" class=\"\"><strong data-start=\"80\" data-end=\"118\">DS V-LINE Stem Cell Collagen Serum</strong> combines the powerful properties of ginseng, collagen, and hyaluronic acid to regenerate, firm, and deeply hydrate the skin. Peptides and botanical extracts boost cell renewal and strengthen the skin’s natural barrier, revealing a smooth, radiant, and youthful complexion.</p>\n<p data-start=\"393\" data-end=\"409\" class=\"\"><strong data-start=\"393\" data-end=\"409\">Ingredients:</strong></p>\n<p data-start=\"411\" data-end=\"986\" class=\"\">Aqua, Pentylene Glycol, Panax Ginseng Extract, Propylene Glycol, Hydrolyzed Wheat Protein, Hydrolyzed Collagen, Niacinamide, Panthenol, Phenoxyethanol, Polysorbate 20, PEG-40 Hydrogenated Castor Oil, Isomalt, Sodium Hyaluronate, Alcohol, Ethylhexylglycerin, Ectoin, Lecithin, Zea Mays (Corn) Germ Oil, Caprylic/Capric Triglyceride, Triticum Vulgare (Wheat) Germ Oil, Chamomilla Recutita (Matricaria) Flower Extract, Calendula Officinalis Flower Extract, Simmondsia Chinensis (Jojoba) Seed Oil, Macadamia Ternifolia Seed Oil, Cyclotetrapeptide-24 Aminocyclohexane Carboxylate.</p>\n</div>\n</div>\n</div>\n<!---->",
+    "published_at": "2026-07-21T00:25:13+02:00",
+    "created_at": "2025-04-21T11:49:13+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "Professional",
+    "tags": [
+      "collagen serum",
+      "professional"
+    ],
+    "variants": [
+      {
+        "id": 51041140343130,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "734127",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "200.00",
+        "grams": 277,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10161714266458,
+        "created_at": "2025-04-21T11:49:16+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 63426409300314,
+        "created_at": "2025-07-27T12:19:52+02:00",
+        "position": 1,
+        "updated_at": "2025-07-27T12:32:50+02:00",
+        "product_id": 10161714266458,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/CollagenTheadSerum.png?v=1753612370",
+        "width": 1275,
+        "height": 1650
+      },
+      {
+        "id": 60793575637338,
+        "created_at": "2025-04-21T11:49:14+02:00",
+        "position": 2,
+        "updated_at": "2025-07-27T12:20:31+02:00",
+        "product_id": 10161714266458,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/CEF6086Large.jpg?v=1753611631",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "id": 63426409529690,
+        "created_at": "2025-07-27T12:19:52+02:00",
+        "position": 3,
+        "updated_at": "2025-07-27T12:32:50+02:00",
+        "product_id": 10161714266458,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/CollagenThreadSerum_3.png?v=1753612370",
+        "width": 1393,
+        "height": 2074
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10161707942234,
+    "title": "DS Scissors",
+    "handle": "scissors",
+    "body_html": "<p><meta charset=\"utf-8\"><span>DS V-LINE Scissors redefine the standard for professional and personal use, offering unmatched precision and durability. Crafted from the finest stainless steel, these scissors are designed to provide a seamless and efficient cutting experience for a variety of applications. Whether you’re a professional seeking the utmost in quality and reliability or an enthusiast demanding precision in your projects, DS V-LINE Scissors are engineered to meet your needs.</span></p>\n<!---->",
+    "published_at": "2026-05-26T21:57:19+02:00",
+    "created_at": "2025-04-21T11:44:48+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "Professional",
+    "tags": [
+      "professional"
+    ],
+    "variants": [
+      {
+        "id": 51041123664218,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "000001",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "22.00",
+        "grams": 14,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10161707942234,
+        "created_at": "2025-04-21T11:44:52+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 70921676783962,
+        "created_at": "2026-02-28T13:33:29+01:00",
+        "position": 1,
+        "updated_at": "2026-02-28T13:33:39+01:00",
+        "product_id": 10161707942234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/Design_ohne_Titel-4.png?v=1772282019",
+        "width": 1600,
+        "height": 2399
+      },
+      {
+        "id": 60793529925978,
+        "created_at": "2025-04-21T11:44:49+02:00",
+        "position": 2,
+        "updated_at": "2026-02-28T13:33:39+01:00",
+        "product_id": 10161707942234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/ds-v-line-makas-14955a.jpg?v=1772282019",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "id": 60793529991514,
+        "created_at": "2025-04-21T11:44:49+02:00",
+        "position": 3,
+        "updated_at": "2026-02-28T13:33:39+01:00",
+        "product_id": 10161707942234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/ds-v-line-makas--287c7.jpg?v=1772282019",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "id": 63426635333978,
+        "created_at": "2025-07-27T12:37:01+02:00",
+        "position": 4,
+        "updated_at": "2026-02-28T13:33:39+01:00",
+        "product_id": 10161707942234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/scissors.png?v=1772282019",
+        "width": 2482,
+        "height": 2746
+      },
+      {
+        "id": 63426635268442,
+        "created_at": "2025-07-27T12:37:01+02:00",
+        "position": 5,
+        "updated_at": "2026-02-28T13:33:39+01:00",
+        "product_id": 10161707942234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/scissorss.png?v=1772282019",
+        "width": 3506,
+        "height": 3869
+      },
+      {
+        "id": 60793530024282,
+        "created_at": "2025-04-21T11:44:49+02:00",
+        "position": 6,
+        "updated_at": "2026-02-28T13:33:39+01:00",
+        "product_id": 10161707942234,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/ds-v-line-makas-1ac807.jpg?v=1772282019",
+        "width": 1200,
+        "height": 800
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10287146139994,
+    "title": "DS V-LINE Tweezer",
+    "handle": "ds-v-line-tweezer",
+    "body_html": "<p>Revolutionizing modern aesthetic and beauty practices, the DS V-Line Collagen IP Protocol is specifically designed to enhance the natural contours of your face and restore youthful skin. The key component of this innovative protocol, the DS V-Line Collagen IP Protocol Tweezers, are engineered to excel in delicate skin treatments. Made of surgical-grade stainless steel, these specialized tweezers offer exceptional precision and control in gently locating and distributing collagen fibers into the skin.</p>",
+    "published_at": "2026-05-26T21:56:46+02:00",
+    "created_at": "2025-07-11T16:08:57+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 51656016167258,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "24.00",
+        "grams": 500,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10287146139994,
+        "created_at": "2025-07-11T16:08:58+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 70921680781658,
+        "created_at": "2026-02-28T13:34:30+01:00",
+        "position": 1,
+        "updated_at": "2026-02-28T13:34:40+01:00",
+        "product_id": 10287146139994,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/Design_ohne_Titel-5.png?v=1772282080",
+        "width": 1600,
+        "height": 2399
+      },
+      {
+        "id": 62937875382618,
+        "created_at": "2025-07-11T16:08:23+02:00",
+        "position": 2,
+        "updated_at": "2026-02-28T13:34:40+01:00",
+        "product_id": 10287146139994,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/DSV-LINETweezers-5.png?v=1772282080",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "id": 62937873940826,
+        "created_at": "2025-07-11T16:08:23+02:00",
+        "position": 3,
+        "updated_at": "2026-02-28T13:34:40+01:00",
+        "product_id": 10287146139994,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/DSV-LINETweezers-2.png?v=1772282080",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "id": 62937873973594,
+        "created_at": "2025-07-11T16:08:23+02:00",
+        "position": 4,
+        "updated_at": "2026-02-28T13:34:40+01:00",
+        "product_id": 10287146139994,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/DSV-LINETweezers-1.png?v=1772282080",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10286928757082,
+    "title": "10 PCS NEEDLE (NANO-HR)",
+    "handle": "10-pcs-needle-nano-hr",
+    "body_html": "<div><strong>✅ HR12 – Targeted Eye Zone Corrector</strong></div>\n<div><br></div>\n<div>Gentle yet effective care for delicate under-eye skin.</div>\n<div><br></div>\n<div><strong>Key Benefits:</strong></div>\n<div>\n<span class=\"Apple-tab-span\"> </span>•<span class=\"Apple-tab-span\"> </span>Designed specifically for the eye contour area</div>\n<div>\n<span class=\"Apple-tab-span\"> </span>•<span class=\"Apple-tab-span\"> </span>Smoothes and reduces fine lines around the eyes</div>\n<div>\n<span class=\"Apple-tab-span\"> </span>•<span class=\"Apple-tab-span\"> </span>Safe and effective for use on sensitive skin and delicate tissue</div>\n<div><br></div>\n<div>HR12 is a specialized solution for the eye area, formulated to reduce the appearance of fine lines and support the skin’s natural elasticity. Its lightweight yet powerful formula makes it suitable for use on sensitive zones, particularly around the eyes.</div>",
+    "published_at": "2026-05-26T21:54:30+02:00",
+    "created_at": "2025-07-11T14:08:22+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 51654021710170,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "36.00",
+        "grams": 500,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10286928757082,
+        "created_at": "2025-07-11T14:08:22+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 62934768320858,
+        "created_at": "2025-07-11T14:06:37+02:00",
+        "position": 1,
+        "updated_at": "2025-07-11T14:06:41+02:00",
+        "product_id": 10286928757082,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/WhatsApp-Image-2024-12-04-at-11.03.15_28af2d8b.jpg?v=1752235601",
+        "width": 1359,
+        "height": 865
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10286935736666,
+    "title": "Advanced Skin Booster HS12",
+    "handle": "10-pcs-needle-nano-hs",
+    "body_html": "<div>\n<div><strong>✅ HS12 – Advanced Skin Booster</strong></div>\n<div><strong>10 PCS NEEDLE (NANO-HS)</strong></div>\n<div>\n<br>Enhance skin tone, firmness, and hydration with targeted care.</div>\n<div><br></div>\n<div><strong>Key Benefits:</strong></div>\n<div>\n<span class=\"Apple-tab-span\"> </span>•<span class=\"Apple-tab-span\"> </span>Promotes an even skin tone</div>\n<div>\n<span class=\"Apple-tab-span\"> </span>•<span class=\"Apple-tab-span\"> </span>Deeply hydrates and revitalizes the skin</div>\n<div>\n<span class=\"Apple-tab-span\"> </span>•<span class=\"Apple-tab-span\"> </span>Visibly tightens and firms the skin</div>\n<div>\n<span class=\"Apple-tab-span\"> </span>•<span class=\"Apple-tab-span\"> </span>Minimizes the appearance of pores</div>\n<div>\n<span class=\"Apple-tab-span\"> </span>•<span class=\"Apple-tab-span\"> </span>Reduces the look of fine lines</div>\n<div>\n<span class=\"Apple-tab-span\"> </span>•<span class=\"Apple-tab-span\"> </span>Suitable for full-face application</div>\n<div><br></div>\n<div>This intensive formulation is ideal for those seeking overall skin rejuvenation. HS12 delivers noticeable results in tone correction, hydration, and skin texture refinement — making it a must-have in your professional skincare protocol.</div>\n</div>\n<p> </p>",
+    "published_at": "2026-05-26T21:54:01+02:00",
+    "created_at": "2025-07-11T14:14:00+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 51654134399322,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "36.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10286935736666,
+        "created_at": "2025-07-11T14:14:01+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 63776133611866,
+        "created_at": "2025-08-04T13:05:15+02:00",
+        "position": 1,
+        "updated_at": "2025-08-04T13:05:24+02:00",
+        "product_id": 10286935736666,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HS12.jpg?v=1754305524",
+        "width": 900,
+        "height": 1348
+      },
+      {
+        "id": 62934899425626,
+        "created_at": "2025-07-11T14:13:10+02:00",
+        "position": 2,
+        "updated_at": "2025-08-04T13:05:24+02:00",
+        "product_id": 10286935736666,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/WhatsApp-Image-2024-12-04-at-11.03.15_28af2d8b-2.jpg?v=1754305524",
+        "width": 1359,
+        "height": 865
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10857576137050,
+    "title": "COLLAGEN THREAD Body Firming Gel Thread",
+    "handle": "collagen-thread-body-firming-gel-thread",
+    "body_html": "<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Developed with a collagen- and peptide-enriched formula, this body care gel helps support skin elasticity and promotes a smoother-looking skin texture.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Its thread-form technology dissolves during application, allowing the active structure to deliver intensive care directly onto the skin surface. Enriched with Centella Asiatica and silk proteins, the formula helps soothe the skin and support the skin barrier.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">With regular use, it helps improve the appearance of skin texture, leaving the skin looking firmer, smoother, and more refined.</span></p>",
+    "published_at": "2026-05-21T16:13:05+02:00",
+    "created_at": "2026-05-21T16:13:04+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [
+      "expert-only"
+    ],
+    "variants": [
+      {
+        "id": 54200999182682,
+        "title": "Abdomen, Thighs, Buttocks, Arms, Breasts & Hips",
+        "option1": "Abdomen, Thighs, Buttocks, Arms, Breasts & Hips",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "0.00",
+        "grams": 3000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10857576137050,
+        "created_at": "2026-05-26T12:11:53+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72490120282458,
+        "created_at": "2026-05-21T16:12:58+02:00",
+        "position": 1,
+        "updated_at": "2026-05-21T16:13:01+02:00",
+        "product_id": 10857576137050,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/COLLAGENTHREADVu_ecutS_k_las_t_r_c_JelI_cp_1.jpg?v=1779372781",
+        "width": 782,
+        "height": 782
+      },
+      {
+        "id": 72577979515226,
+        "created_at": "2026-05-26T12:03:15+02:00",
+        "position": 2,
+        "updated_at": "2026-05-26T12:03:19+02:00",
+        "product_id": 10857576137050,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/IMG-3150.png?v=1779789799",
+        "width": 800,
+        "height": 1087
+      }
+    ],
+    "options": [
+      {
+        "name": "Körperstelle",
+        "position": 1,
+        "values": [
+          "Abdomen, Thighs, Buttocks, Arms, Breasts & Hips"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10857575055706,
+    "title": "HYA THREAD Volumizing Thread Care Set (B2B)",
+    "handle": "hya-thread-volumizing-thread-care-set-1",
+    "body_html": "<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Developed with multi-molecular hyaluronic acid complexes and thread-form technology, this professional care set is designed to intensely support skin hydration and promote a fuller-looking complexion.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">The thread-form structure dissolves during application to deliver concentrated moisture to the skin, while the accompanying serum phase helps enhance the absorption of active ingredients.</span></p>\n<p><span lang=\"EN\" style=\"font-size: 12.0pt; line-height: 115%; font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman'; mso-ansi-language: EN; mso-fareast-language: EN-GB; mso-bidi-language: AR-SA;\">With regular use, it helps support a plumper, smoother, and more refined skin appearance.</span></p>",
+    "published_at": "2026-05-21T16:11:28+02:00",
+    "created_at": "2026-05-21T16:11:26+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54183563952474,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "164.00",
+        "grams": 2000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10857575055706,
+        "created_at": "2026-05-21T16:11:27+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72490096853338,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 1,
+        "updated_at": "2026-05-21T16:11:17+02:00",
+        "product_id": 10857575055706,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_1.jpg?v=1779372677",
+        "width": 1536,
+        "height": 1536
+      },
+      {
+        "id": 72490096886106,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 2,
+        "updated_at": "2026-05-21T16:11:22+02:00",
+        "product_id": 10857575055706,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_2.png?v=1779372682",
+        "width": 3507,
+        "height": 3508
+      },
+      {
+        "id": 72490096918874,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 3,
+        "updated_at": "2026-05-21T16:11:20+02:00",
+        "product_id": 10857575055706,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_3.png?v=1779372680",
+        "width": 2481,
+        "height": 2481
+      },
+      {
+        "id": 72490096951642,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 4,
+        "updated_at": "2026-05-21T16:11:19+02:00",
+        "product_id": 10857575055706,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_4.png?v=1779372679",
+        "width": 2481,
+        "height": 2481
+      },
+      {
+        "id": 72490096984410,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 5,
+        "updated_at": "2026-05-21T16:11:18+02:00",
+        "product_id": 10857575055706,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_6.png?v=1779372678",
+        "width": 1792,
+        "height": 1792
+      },
+      {
+        "id": 72490097017178,
+        "created_at": "2026-05-21T16:11:14+02:00",
+        "position": 6,
+        "updated_at": "2026-05-21T16:11:19+02:00",
+        "product_id": 10857575055706,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/HYATHREADHacimlendiriciI_cpBak_mSeti_5.png?v=1779372679",
+        "width": 1792,
+        "height": 1792
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10857573744986,
+    "title": "COLLAGEN THREAD Barrier Repair Gel Thread",
+    "handle": "collagen-post-collagen-thread-repair-gel",
+    "body_html": "<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Developed to support the skin’s recovery process following collagen thread applications, this care gel helps strengthen the skin barrier and soothe the appearance of sensitivity.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Its lightweight and comfortable texture gently envelops the skin, supports moisture balance, and helps promote a calmer and more balanced skin appearance.</span></p>",
+    "published_at": "2026-05-21T16:10:14+02:00",
+    "created_at": "2026-05-21T16:10:13+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [
+      "expert-only"
+    ],
+    "variants": [
+      {
+        "id": 54183561298266,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "0.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10857573744986,
+        "created_at": "2026-05-21T16:10:13+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72490056155482,
+        "created_at": "2026-05-21T16:07:56+02:00",
+        "position": 1,
+        "updated_at": "2026-05-21T16:08:00+02:00",
+        "product_id": 10857573744986,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/CollagenDNApost4.png?v=1779372480",
+        "width": 1088,
+        "height": 1088
+      },
+      {
+        "id": 72490056253786,
+        "created_at": "2026-05-21T16:07:56+02:00",
+        "position": 2,
+        "updated_at": "2026-05-21T16:08:00+02:00",
+        "product_id": 10857573744986,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/COLLAGENTHREADBariyerOnar_c_JelI_cp_3.png?v=1779372480",
+        "width": 1792,
+        "height": 1792
+      },
+      {
+        "id": 72490056188250,
+        "created_at": "2026-05-21T16:07:56+02:00",
+        "position": 3,
+        "updated_at": "2026-05-21T16:08:00+02:00",
+        "product_id": 10857573744986,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/COLLAGENTHREADBariyerOnar_c_JelI_cp_1.jpg?v=1779372480",
+        "width": 3488,
+        "height": 3488
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10857568895322,
+    "title": "MESO SHINE Revitalizing Serum",
+    "handle": "meso-shine-revitalizing-serum",
+    "body_html": "<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Enriched with peptide complexes, fermented actives, niacinamide, and hyaluronic acid derivatives, this intensive mesotherapy care serum helps support skin revitalization, improve the appearance of uneven tone, and promote a brighter-looking complexion.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Its multi-functional active complex helps support the skin barrier while contributing to the maintenance of skin elasticity. With regular use, it helps promote a smoother, more vibrant, and more refined skin appearance.</span></p>",
+    "published_at": "2026-05-21T16:06:31+02:00",
+    "created_at": "2026-05-21T16:06:30+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [
+      "expert-only"
+    ],
+    "variants": [
+      {
+        "id": 54183522206042,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "0.00",
+        "grams": 3000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10857568895322,
+        "created_at": "2026-05-21T16:06:30+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72489992028506,
+        "created_at": "2026-05-21T16:04:45+02:00",
+        "position": 1,
+        "updated_at": "2026-05-21T16:04:48+02:00",
+        "product_id": 10857568895322,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/MESOSHINECanland_r_c_Serum_2.jpg?v=1779372288",
+        "width": 718,
+        "height": 718
+      },
+      {
+        "id": 72489991995738,
+        "created_at": "2026-05-21T16:04:45+02:00",
+        "position": 2,
+        "updated_at": "2026-05-21T16:04:51+02:00",
+        "product_id": 10857568895322,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/MESOSHINESerum_3_3ada7b6e-2661-4197-9de2-3d1aba9cf5ef.png?v=1779372291",
+        "width": 3584,
+        "height": 3584
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10857558212954,
+    "title": "MESO SHINE GOLD Illuminating Serum",
+    "handle": "meso-shine-gold-illuminating-serum",
+    "body_html": "<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Enriched with a multi-peptide complex, niacinamide, and hyaluronic acid derivatives, this intensive mesotherapy care serum helps promote a more even-looking skin tone, improved elasticity, and a radiant complexion.</span></p>\n<p class=\"MsoNormal\" style=\"line-height: normal; margin: 14.0pt 0in 14.0pt 0in;\"><span lang=\"EN\" style=\"font-family: 'Times New Roman',serif; mso-fareast-font-family: 'Times New Roman';\">Its advanced active complex supports the skin barrier and moisture balance, while gold particles help enhance the skin’s natural glow and vitality.</span></p>",
+    "published_at": "2026-05-21T16:01:02+02:00",
+    "created_at": "2026-05-21T16:01:00+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [
+      "expert-only"
+    ],
+    "variants": [
+      {
+        "id": 54183465910618,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "price": "0.00",
+        "grams": 0,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10857558212954,
+        "created_at": "2026-05-21T16:01:00+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72489926295898,
+        "created_at": "2026-05-21T16:00:02+02:00",
+        "position": 1,
+        "updated_at": "2026-05-21T16:00:09+02:00",
+        "product_id": 10857558212954,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/MESOSHINESerum_3.png?v=1779372009",
+        "width": 3584,
+        "height": 3584
+      },
+      {
+        "id": 72489926263130,
+        "created_at": "2026-05-21T16:00:02+02:00",
+        "position": 2,
+        "updated_at": "2026-05-21T16:00:07+02:00",
+        "product_id": 10857558212954,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/MESOSHINEGOLDAyd_nlat_c_Serum_2.jpg?v=1779372007",
+        "width": 4487,
+        "height": 4487
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839611408730,
+    "title": "40 Deep Peeling Serum",
+    "handle": "40-purifying-peeling-serum",
+    "body_html": "<p><span dir=\"auto\">This peeling serum, developed to cleanse the skin and unclog pores simultaneously, gently cleanses the skin with a combination of AHA and BHA. Its balanced formula, containing 10% AHA and 2% BHA, helps remove dead cells and cleanse pores. It supports a smoother, more balanced, and refined appearance of the skin texture.</span></p>",
+    "published_at": "2026-05-04T21:32:37+02:00",
+    "created_at": "2026-05-04T21:32:36+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54537211248986,
+        "title": "30ml",
+        "option1": "30ml",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "56.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839611408730,
+        "created_at": "2026-08-08T12:01:47+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72152246976858,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T11:40:45+02:00",
+        "product_id": 10839611408730,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu-2306d_abea93e8-b2cb-466b-a4cd-74e3fabbe6b4.jpg?v=1777974045",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72152246911322,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T11:40:44+02:00",
+        "product_id": 10839611408730,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu-9f36-7_ed7e0790-6a72-4a92-8c7e-c30bdd583cf2.jpg?v=1777974044",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152247009626,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T11:40:44+02:00",
+        "product_id": 10839611408730,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu-b147b1_5b350de5-311a-4f86-9cf3-8ac51399ba84.jpg?v=1777974044",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152247042394,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T11:40:45+02:00",
+        "product_id": 10839611408730,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu--be099_ef100b68-73ca-430e-8f8b-37ce66dfaf10.jpg?v=1777974045",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152246878554,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T11:40:45+02:00",
+        "product_id": 10839611408730,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu-8-8699_f5f4fe0b-479d-4255-9e97-deb66f92efed.jpg?v=1777974045",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152246944090,
+        "created_at": "2026-05-05T11:40:41+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T11:40:44+02:00",
+        "product_id": 10839611408730,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aha-bha-peeling-serumu-562f41_e0d567a8-6a07-46e9-9832-185e221c2d0f.jpg?v=1777974044",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Volume",
+        "position": 1,
+        "values": [
+          "30ml"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839611375962,
+    "title": "42 Sebum Balancing Sulfur Serum",
+    "handle": "42-sebum-balancing-sulfur-serum",
+    "body_html": "<p><span class=\"left_line teksatir\"><span><span dir=\"auto\">This sulfur-infused serum, developed to target and balance localized imperfections, helps balance excess sebum, cleanses pores, and contributes to a cleaner complexion. Its concentrated and targeted formula allows for application only to areas where needed. It provides a more balanced, calm, and purified appearance to the skin.</span></span></span></p>",
+    "published_at": "2026-05-04T21:32:36+02:00",
+    "created_at": "2026-05-04T21:32:35+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54537218130266,
+        "title": "30ml",
+        "option1": "30ml",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "58.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839611375962,
+        "created_at": "2026-08-08T12:06:58+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72152297767258,
+        "created_at": "2026-05-05T11:44:33+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T11:44:36+02:00",
+        "product_id": 10839611375962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/s.o--c8dc6cea3_65d9889c-c56a-4287-8394-bd10aa31d6b9.jpg?v=1777974276",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72152297668954,
+        "created_at": "2026-05-05T11:44:33+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T11:44:35+02:00",
+        "product_id": 10839611375962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/s.o-0-ab2f-44a_ca95ccdb-1e06-4d1b-8c29-4ae6fccfee9e.jpg?v=1777974275",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152297800026,
+        "created_at": "2026-05-05T11:44:33+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T11:44:35+02:00",
+        "product_id": 10839611375962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/s.o-de668ac532_a134f1fe-5a1b-4350-994b-35156853b963.jpg?v=1777974275",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152297734490,
+        "created_at": "2026-05-05T11:44:33+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T11:44:36+02:00",
+        "product_id": 10839611375962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/s.o-a-0e97-435_beed3938-31b4-444a-acd3-c2e1393ff5e0.jpg?v=1777974276",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72152297701722,
+        "created_at": "2026-05-05T11:44:33+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T11:44:38+02:00",
+        "product_id": 10839611375962,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/s.o-3-adab-090_b728094a-946f-4d77-84b8-98c0ab4965e9.jpg?v=1777974278",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Volume",
+        "position": 1,
+        "values": [
+          "30ml"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839605051738,
+    "title": "HYA THREAD Volumizing Thread Care Set",
+    "handle": "hya-thread-volumizing-thread-care-set",
+    "body_html": "<p><span dir=\"auto\">This professional skincare set, developed with hyaluronic acid complexes of varying molecular weights and thread-form technology, is designed to intensely support skin hydration and provide a fuller appearance. The thread-form structure dissolves during application, providing high-intensity hydration, while the accompanying serum phase helps the skin absorb the active ingredients more effectively. With regular use, it supports a fuller, smoother, and more refined complexion.</span><br></p>",
+    "published_at": "2026-05-04T21:09:16+02:00",
+    "created_at": "2026-05-04T21:09:14+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [
+      "expert-only"
+    ],
+    "variants": [
+      {
+        "id": 54102808756570,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "0.00",
+        "grams": 0,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839605051738,
+        "created_at": "2026-05-04T21:09:15+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72154580648282,
+        "created_at": "2026-05-05T14:38:05+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T14:38:08+02:00",
+        "product_id": 10839605051738,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/hya-thread-hacimlendirici-ip-bakim-set-89b198_1.jpg?v=1777984688",
+        "width": 1536,
+        "height": 1536
+      },
+      {
+        "id": 72154631209306,
+        "created_at": "2026-05-05T14:41:48+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T14:41:53+02:00",
+        "product_id": 10839605051738,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/hya-thread-hacimlendirici-ip-bakim-set-1c6340_1_1.png?v=1777984913",
+        "width": 3507,
+        "height": 3508
+      },
+      {
+        "id": 72154580615514,
+        "created_at": "2026-05-05T14:38:05+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T14:38:10+02:00",
+        "product_id": 10839605051738,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/hya-thread-hacimlendirici-ip-bakim-set-a5f7c7_1.jpg?v=1777984690",
+        "width": 2481,
+        "height": 2481
+      },
+      {
+        "id": 72154580582746,
+        "created_at": "2026-05-05T14:38:05+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T14:38:10+02:00",
+        "product_id": 10839605051738,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/hya-thread-hacimlendirici-ip-bakim-set--483e-_2.png?v=1777984690",
+        "width": 1792,
+        "height": 1792
+      },
+      {
+        "id": 72154580549978,
+        "created_at": "2026-05-05T14:38:05+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T14:38:10+02:00",
+        "product_id": 10839605051738,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/hya-thread-hacimlendirici-ip-bakim-set-c67775_1.png?v=1777984690",
+        "width": 2481,
+        "height": 2481
+      },
+      {
+        "id": 72154580517210,
+        "created_at": "2026-05-05T14:38:05+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T14:38:10+02:00",
+        "product_id": 10839605051738,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/hya-thread-hacimlendirici-ip-bakim-set-403995_1.png?v=1777984690",
+        "width": 1792,
+        "height": 1792
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839604298074,
+    "title": "SucraEx Barrier Repair Cream",
+    "handle": "sucraex-barrier-repair-cream",
+    "body_html": "<div class=\"MiddleList\">\n<div class=\"Formline BorderNone OnYaziContent\" id=\"divOnyazi\"><span class=\"left_line teksatir\"><span><span dir=\"auto\">Developed to support the skin barrier and balance sensitivity, this moisturizing cream helps soothe and strengthen the skin by providing intense hydration.</span><br><span dir=\"auto\">Despite its rich composition, its light and comfortable texture allows for easy absorption. Especially effective for skin with high hydration needs and sensitivity, it contributes to a more balanced, smoother, and comfortable appearance.</span></span></span></div>\n</div>\n<div class=\"BottomList\">\n<div class=\"ProductIcon hidden-phone\">\n<div class=\"FiyatHaberVer\">\n<a id=\"aFiyatAlarmEkleBtn\" class=\"tipL\" data-action=\"1\" title=\"Notify me when the price drops.\" data-original-title=\"Fiyat Düşünce Haber Ver\"></a>\n<div class=\"boxIcon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16.89\" height=\"17.914\" viewbox=\"0 0 16.89 17.914\"><path id=\"Union_3\" data-name=\"Union 3\" d=\"M-5963.635,17.414h-14.34A1.028,1.028,0,0,1-5979,16.39v-2.05a1.028,1.028,0,0,1,1.025-1.023,1.027,1.027,0,0,1,1.025,1.023v1.025h12.292V14.341a1.027,1.027,0,0,1,1.023-1.023,1.027,1.027,0,0,1,1.025,1.023v2.05a1.027,1.027,0,0,1-1.025,1.023Zm-7.764-5.306-4.1-2.889a1.026,1.026,0,0,1-.246-1.424,1.02,1.02,0,0,1,.667-.42,1.016,1.016,0,0,1,.768.174l2.481,1.734c0-.021,0-.042,0-.064V1.025A1.027,1.027,0,0,1-5970.8,0a1.027,1.027,0,0,1,1.023,1.025v8.2l2.458-1.852a1.027,1.027,0,0,1,1.435.206,1.025,1.025,0,0,1-.2,1.433l-4.1,3.073a1.027,1.027,0,0,1-.614.206A1.031,1.031,0,0,1-5971.4,12.108Z\" transform=\"translate(5979.25 0.25)\" fill=\"#231f20\" stroke=\"#fff\" stroke-width=\"0.5\"></path></svg></div>\n</div>\n</div>\n</div>",
+    "published_at": "2026-05-04T21:07:04+02:00",
+    "created_at": "2026-05-04T21:07:03+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54102798106970,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "46.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839604298074,
+        "created_at": "2026-05-04T21:07:03+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72154676396378,
+        "created_at": "2026-05-05T14:47:29+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T14:47:31+02:00",
+        "product_id": 10839604298074,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/sucraex-bariyer-onarici-krem-1b1-d6_1.jpg?v=1777985251",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72154676363610,
+        "created_at": "2026-05-05T14:47:29+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T14:47:31+02:00",
+        "product_id": 10839604298074,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/sucraex-bariyer-onarici-krem-f-82d1_1.jpg?v=1777985251",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 73884960555354,
+        "created_at": "2026-07-25T19:44:42+02:00",
+        "position": 3,
+        "updated_at": "2026-07-25T19:44:47+02:00",
+        "product_id": 10839604298074,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/DSVLINE_SucraEX-Strengthens_the_skin_barrier.png?v=1785001487",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": 73884971303258,
+        "created_at": "2026-07-25T19:46:46+02:00",
+        "position": 4,
+        "updated_at": "2026-07-25T19:46:51+02:00",
+        "product_id": 10839604298074,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/SucraEx_Reducesmoistureloss.png?v=1785001611",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": 72154676265306,
+        "created_at": "2026-05-05T14:47:29+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T14:47:31+02:00",
+        "product_id": 10839604298074,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/sucraex-bariyer-onarici-krem-b4-b27_1.jpg?v=1777985251",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154676232538,
+        "created_at": "2026-05-05T14:47:29+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T14:47:32+02:00",
+        "product_id": 10839604298074,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/sucraex-bariyer-onarici-krem--8d87a_1.jpg?v=1777985252",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839603970394,
+    "title": "41 Eye Contour Rejuvenating Retinol Serum",
+    "handle": "41-eye-contour-rejuvenating-retinol-serum",
+    "body_html": "<p><span dir=\"auto\">Developed to support the delicate structure of the eye area, this serum, with its bakuchiol-containing formula, con</span><span dir=\"auto\">tributes to</span></p>\n<p><span class=\"left_line teksatir\"><span><span dir=\"auto\">a more balanced and smoother appearance of the eye contour. Bakuchiol, known for its retinol-like effects, offers comfortable use around the eyes thanks to its gentle texture. With regular use, it helps the eye contour look more vibrant, brighter, and more refined.</span></span></span></p>\n<div class=\"BottomList\">\n<div class=\"ProductIcon hidden-phone\">\n<div class=\"FiyatHaberVer\">\n<a id=\"aFiyatAlarmEkleBtn\" class=\"tipL\" data-action=\"1\" title=\"Notify me when the price drops.\" data-original-title=\"Fiyat Düşünce Haber Ver\"></a>\n<div class=\"boxIcon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16.89\" height=\"17.914\" viewbox=\"0 0 16.89 17.914\"><path id=\"Union_3\" data-name=\"Union 3\" d=\"M-5963.635,17.414h-14.34A1.028,1.028,0,0,1-5979,16.39v-2.05a1.028,1.028,0,0,1,1.025-1.023,1.027,1.027,0,0,1,1.025,1.023v1.025h12.292V14.341a1.027,1.027,0,0,1,1.023-1.023,1.027,1.027,0,0,1,1.025,1.023v2.05a1.027,1.027,0,0,1-1.025,1.023Zm-7.764-5.306-4.1-2.889a1.026,1.026,0,0,1-.246-1.424,1.02,1.02,0,0,1,.667-.42,1.016,1.016,0,0,1,.768.174l2.481,1.734c0-.021,0-.042,0-.064V1.025A1.027,1.027,0,0,1-5970.8,0a1.027,1.027,0,0,1,1.023,1.025v8.2l2.458-1.852a1.027,1.027,0,0,1,1.435.206,1.025,1.025,0,0,1-.2,1.433l-4.1,3.073a1.027,1.027,0,0,1-.614.206A1.031,1.031,0,0,1-5971.4,12.108Z\" transform=\"translate(5979.25 0.25)\" fill=\"#231f20\" stroke=\"#fff\" stroke-width=\"0.5\"></path></svg></div>\n</div>\n</div>\n</div>",
+    "published_at": "2026-05-04T21:06:10+02:00",
+    "created_at": "2026-05-04T21:06:09+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54531209888090,
+        "title": "30ml",
+        "option1": "30ml",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "64.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839603970394,
+        "created_at": "2026-08-08T03:46:32+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72154702512474,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T14:50:17+02:00",
+        "product_id": 10839603970394,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu-c71967_1.jpg?v=1777985417",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72154702479706,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T14:50:17+02:00",
+        "product_id": 10839603970394,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu-f63-4e_1.jpg?v=1777985417",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154702446938,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T14:50:17+02:00",
+        "product_id": 10839603970394,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu-3a1-e9_1.jpg?v=1777985417",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154702414170,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T14:50:17+02:00",
+        "product_id": 10839603970394,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu--276f-_1.jpg?v=1777985417",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154702381402,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T14:50:17+02:00",
+        "product_id": 10839603970394,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu-a-d12b_1.jpg?v=1777985417",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154702348634,
+        "created_at": "2026-05-05T14:50:15+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T14:50:18+02:00",
+        "product_id": 10839603970394,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/bakuchiol-goz-cevresi-serumu-3491a8_1.jpg?v=1777985418",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Volume",
+        "position": 1,
+        "values": [
+          "30ml"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839603446106,
+    "title": "43 Moisturizing Hyaluronic 3D Serum",
+    "handle": "43-moisturizing-hyaluronic-3d-serum",
+    "body_html": "<div class=\"MiddleList\">\n<div class=\"Formline BorderNone OnYaziContent\" id=\"divOnyazi\"><span class=\"left_line teksatir\"><span><span dir=\"auto\">Developed to support the skin's moisture balance in a multi-layered way, this serum acts on different layers of the skin with a combination of hyaluronic acid with varying molecular weights. It contributes to a more balanced and plump appearance of skin that needs moisture support. Thanks to its light and fast-absorbing texture, it intensely moisturizes the skin without leaving a heavy feeling.</span></span></span></div>\n</div>\n<div class=\"BottomList\">\n<div class=\"ProductIcon hidden-phone\">\n<div class=\"FiyatHaberVer\">\n<a id=\"aFiyatAlarmEkleBtn\" class=\"tipL\" data-action=\"1\" title=\"Notify me when the price drops.\" data-original-title=\"Fiyat Düşünce Haber Ver\"></a>\n<div class=\"boxIcon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16.89\" height=\"17.914\" viewbox=\"0 0 16.89 17.914\"><path id=\"Union_3\" data-name=\"Union 3\" d=\"M-5963.635,17.414h-14.34A1.028,1.028,0,0,1-5979,16.39v-2.05a1.028,1.028,0,0,1,1.025-1.023,1.027,1.027,0,0,1,1.025,1.023v1.025h12.292V14.341a1.027,1.027,0,0,1,1.023-1.023,1.027,1.027,0,0,1,1.025,1.023v2.05a1.027,1.027,0,0,1-1.025,1.023Zm-7.764-5.306-4.1-2.889a1.026,1.026,0,0,1-.246-1.424,1.02,1.02,0,0,1,.667-.42,1.016,1.016,0,0,1,.768.174l2.481,1.734c0-.021,0-.042,0-.064V1.025A1.027,1.027,0,0,1-5970.8,0a1.027,1.027,0,0,1,1.023,1.025v8.2l2.458-1.852a1.027,1.027,0,0,1,1.435.206,1.025,1.025,0,0,1-.2,1.433l-4.1,3.073a1.027,1.027,0,0,1-.614.206A1.031,1.031,0,0,1-5971.4,12.108Z\" transform=\"translate(5979.25 0.25)\" fill=\"#231f20\" stroke=\"#fff\" stroke-width=\"0.5\"></path></svg></div>\n</div>\n</div>\n</div>",
+    "published_at": "2026-05-04T21:05:11+02:00",
+    "created_at": "2026-05-04T21:05:10+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54102780838234,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": false,
+        "price": "73.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839603446106,
+        "created_at": "2026-05-04T21:05:10+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72154767786330,
+        "created_at": "2026-05-05T14:55:11+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T14:55:14+02:00",
+        "product_id": 10839603446106,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/3d-hyaluronik-nem-serumu--4116-_1.jpg?v=1777985714",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72154767753562,
+        "created_at": "2026-05-05T14:55:11+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T14:55:13+02:00",
+        "product_id": 10839603446106,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/3d-hyaluronik-nem-serumu-14-803_1.jpg?v=1777985713",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154767720794,
+        "created_at": "2026-05-05T14:55:11+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T14:55:13+02:00",
+        "product_id": 10839603446106,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/3d-hyaluronik-nem-serumu-a2-f4a_1.jpg?v=1777985713",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154767688026,
+        "created_at": "2026-05-05T14:55:11+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T14:55:14+02:00",
+        "product_id": 10839603446106,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/3d-hyaluronik-nem-serumu-b-4468_1.jpg?v=1777985714",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154767655258,
+        "created_at": "2026-05-05T14:55:11+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T14:55:13+02:00",
+        "product_id": 10839603446106,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/3d-hyaluronik-nem-serumu-d-8df4_1.jpg?v=1777985713",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839592894810,
+    "title": "Lumea SPF50 Sunscreen Cream",
+    "handle": "lumea-spf50-sunscreen-cream",
+    "body_html": "<p><span>This broad-spectrum sunscreen, developed to protect skin from the harmful effects of the sun and support it against environmental factors, provides an effective barrier against UVA and UVB rays with SPF 50+ protection. Its lightweight and comfortable texture allows for application without feeling heavy on the skin. With regular use, it contributes to a more balanced, vibrant, and protected appearance of the skin.</span></p>",
+    "published_at": "2026-05-04T20:41:09+02:00",
+    "created_at": "2026-05-04T20:41:08+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54102706618714,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "36.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839592894810,
+        "created_at": "2026-05-04T20:41:08+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72154871431514,
+        "created_at": "2026-05-05T15:01:19+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T15:01:22+02:00",
+        "product_id": 10839592894810,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/lumea-anti-age-gunes-koruyucu-spf-50-cd-a41_1.jpg?v=1777986082",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 73912692670810,
+        "created_at": "2026-07-27T18:57:37+02:00",
+        "position": 2,
+        "updated_at": "2026-07-27T18:57:41+02:00",
+        "product_id": 10839592894810,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/Lumea_ProductPicture2.png?v=1785171461",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": 73912645419354,
+        "created_at": "2026-07-27T18:55:23+02:00",
+        "position": 3,
+        "updated_at": "2026-07-27T18:55:27+02:00",
+        "product_id": 10839592894810,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/Lumea_Productpicture1.png?v=1785171327",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": 73912733303130,
+        "created_at": "2026-07-27T19:00:07+02:00",
+        "position": 4,
+        "updated_at": "2026-07-27T19:00:12+02:00",
+        "product_id": 10839592894810,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/Lumea_ProductPicture3.png?v=1785171612",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": 73912860213594,
+        "created_at": "2026-07-27T19:10:01+02:00",
+        "position": 5,
+        "updated_at": "2026-07-27T19:10:05+02:00",
+        "product_id": 10839592894810,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/Lumea_ProductPicture4.png?v=1785172205",
+        "width": 1254,
+        "height": 1254
+      },
+      {
+        "id": 72154871267674,
+        "created_at": "2026-05-05T15:01:19+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T15:01:23+02:00",
+        "product_id": 10839592894810,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/lumea-anti-age-gunes-koruyucu-spf-50-70-41b_1.jpg?v=1777986083",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839591223642,
+    "title": "44 Regenerating Retinol Serum",
+    "handle": "44-regenerating-retinol-serum",
+    "body_html": "<p><span>This intensive care serum, developed to support the skin's renewal process overnight, helps to balance skin appearance with its formula containing pure retinol and vitamin E. Thanks to its water-free concentrated structure, it is effectively absorbed by the skin. With regular use, it helps the skin texture look smoother, more balanced, and more refined.</span></p>",
+    "published_at": "2026-05-04T20:37:50+02:00",
+    "created_at": "2026-05-04T20:37:48+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54537225535834,
+        "title": "30ml",
+        "option1": "30ml",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "58.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839591223642,
+        "created_at": "2026-08-08T12:08:34+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72154961019226,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10839591223642,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu-b5a1-7.jpg?v=1777986454",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72154960986458,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10839591223642,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu-3dfe00_1.jpg?v=1777986454",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960953690,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10839591223642,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu--ad13-_1.jpg?v=1777986454",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960920922,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T15:07:35+02:00",
+        "product_id": 10839591223642,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu--9bcf-_1.jpg?v=1777986455",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960888154,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10839591223642,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu-2cc-4d_1.jpg?v=1777986454",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960855386,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10839591223642,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu-c7-873_1.jpg?v=1777986454",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960822618,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 7,
+        "updated_at": "2026-05-05T15:07:34+02:00",
+        "product_id": 10839591223642,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu--d5478_1.jpg?v=1777986454",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72154960789850,
+        "created_at": "2026-05-05T15:07:31+02:00",
+        "position": 8,
+        "updated_at": "2026-05-05T15:07:33+02:00",
+        "product_id": 10839591223642,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/retinol-gece-yenileme-serumu--fcd5-_1.jpg?v=1777986453",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Volume",
+        "position": 1,
+        "values": [
+          "30ml"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839578673498,
+    "title": "46 Collagen-Supported Vitamin C Serum",
+    "handle": "46-collagen-supported-vitamin-c-serum",
+    "body_html": "<p><span>Developed to support and balance skin appearance, this serum's formula, containing 4.5% marine collagen and 0.5% vitamin C, helps the skin achieve a firmer, fuller, and more vibrant look. Thanks to its antioxidant effect, it protects the skin against environmental damage, and with regular use, it helps the skin look smoother, fuller, and more refined.</span></p>",
+    "published_at": "2026-05-04T20:22:23+02:00",
+    "created_at": "2026-05-04T20:22:22+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54102585803098,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "82.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839578673498,
+        "created_at": "2026-05-04T20:22:22+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72155061125466,
+        "created_at": "2026-05-05T15:14:21+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T15:14:24+02:00",
+        "product_id": 10839578673498,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/kolajen-destekli-c-vitamini-serumu-f01123.jpg?v=1777986864",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72155061092698,
+        "created_at": "2026-05-05T15:14:21+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T15:14:24+02:00",
+        "product_id": 10839578673498,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/kolajen-destekli-c-vitamini-serumu-38d124_1.jpg?v=1777986864",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155061059930,
+        "created_at": "2026-05-05T15:14:21+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T15:14:24+02:00",
+        "product_id": 10839578673498,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/kolajen-destekli-c-vitamini-serumu-2c9f5d_1.jpg?v=1777986864",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155061027162,
+        "created_at": "2026-05-05T15:14:21+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T15:14:23+02:00",
+        "product_id": 10839578673498,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/kolajen-destekli-c-vitamini-serumu--730ae_1.jpg?v=1777986863",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155060994394,
+        "created_at": "2026-05-05T15:14:21+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T15:14:24+02:00",
+        "product_id": 10839578673498,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/kolajen-destekli-c-vitamini-serumu-a05d-c_1.jpg?v=1777986864",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839578476890,
+    "title": "47 Brightening Vitamin C Serum",
+    "handle": "47-brightening-vitamin-c-serum",
+    "body_html": "<p><span>Developed to brighten skin's appearance and support it against environmental effects, this serum, with its formula containing 10% stabilized Vitamin C, helps to balance skin tone. Thanks to its antioxidant effect, it helps protect the skin against free radicals. With regular use, it helps the skin look more vibrant, clearer, and more balanced.</span></p>",
+    "published_at": "2026-05-04T20:22:11+02:00",
+    "created_at": "2026-05-04T20:22:09+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54102582264154,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "58.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839578476890,
+        "created_at": "2026-05-04T20:22:09+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72155088879962,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T15:17:23+02:00",
+        "product_id": 10839578476890,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serum-f0a-5f.jpg?v=1777987043",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72155088847194,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T15:17:23+02:00",
+        "product_id": 10839578476890,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu-012175_1.jpg?v=1777987043",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155088814426,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T15:17:22+02:00",
+        "product_id": 10839578476890,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu-4811-9_1.jpg?v=1777987042",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155088781658,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T15:17:23+02:00",
+        "product_id": 10839578476890,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu-62a-a0_1.jpg?v=1777987043",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155088748890,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T15:17:22+02:00",
+        "product_id": 10839578476890,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu-669d5c_1.jpg?v=1777987042",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155088716122,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T15:17:23+02:00",
+        "product_id": 10839578476890,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu--4538-_1.jpg?v=1777987043",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155088683354,
+        "created_at": "2026-05-05T15:17:20+02:00",
+        "position": 7,
+        "updated_at": "2026-05-05T15:17:22+02:00",
+        "product_id": 10839578476890,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/aydinlatici-c-vitamini-serumu-c-4d6d_1.jpg?v=1777987042",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10839568515418,
+    "title": "45 Brightening Niacinamide Serum",
+    "handle": "45-brightening-niacinamide-serum",
+    "body_html": "<p><span>This intensive serum, containing 15% Niacinamide (Vitamin B3) and 5% Glycolic Acid, targets uneven skin tone, pigment spots, and the appearance of enlarged pores. Its gentle exfoliating formula supports skin renewal, helping to create a smoother, more balanced, and radiant complexion. It also helps maintain sebum balance.</span></p>",
+    "published_at": "2026-05-04T20:13:35+02:00",
+    "created_at": "2026-05-04T20:13:34+02:00",
+    "updated_at": "2026-08-09T06:02:58+02:00",
+    "vendor": "DS V-LINE",
+    "product_type": "",
+    "tags": [],
+    "variants": [
+      {
+        "id": 54102548709722,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": null,
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "price": "58.00",
+        "grams": 1000,
+        "compare_at_price": null,
+        "position": 1,
+        "product_id": 10839568515418,
+        "created_at": "2026-05-04T20:13:34+02:00",
+        "updated_at": "2026-08-09T06:02:58+02:00"
+      }
+    ],
+    "images": [
+      {
+        "id": 72155110310234,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 1,
+        "updated_at": "2026-05-05T15:19:28+02:00",
+        "product_id": 10839568515418,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum-b39d65.jpg?v=1777987168",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "id": 72155110277466,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 2,
+        "updated_at": "2026-05-05T15:19:28+02:00",
+        "product_id": 10839568515418,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum-9d9-4c.jpg?v=1777987168",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155110244698,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 3,
+        "updated_at": "2026-05-05T15:19:28+02:00",
+        "product_id": 10839568515418,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum-03-772.jpg?v=1777987168",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155110211930,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 4,
+        "updated_at": "2026-05-05T15:19:28+02:00",
+        "product_id": 10839568515418,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum--e962e.jpg?v=1777987168",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155110179162,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 5,
+        "updated_at": "2026-05-05T15:19:28+02:00",
+        "product_id": 10839568515418,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum-3-83f3.jpg?v=1777987168",
+        "width": 1000,
+        "height": 1000
+      },
+      {
+        "id": 72155110146394,
+        "created_at": "2026-05-05T15:19:26+02:00",
+        "position": 6,
+        "updated_at": "2026-05-05T15:19:29+02:00",
+        "product_id": 10839568515418,
+        "variant_ids": [],
+        "src": "https://cdn.shopify.com/s/files/1/0945/3931/7594/files/niacinamide-aydinlatici-serum-024-43.jpg?v=1777987169",
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "options": [
+      {
+        "name": "Title",
+        "position": 1,
+        "values": [
+          "Default Title"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 4634,
+    "name": "ماسک کرمی ادونس",
+    "slug": "%d9%85%d8%a7%d8%b3%da%a9-%da%a9%d8%b1%d9%85%db%8c-%d8%a7%d8%af%d9%88%d9%86%d8%b3",
+    "cats": [
+      "Advanced",
+      "اکلدو",
+      "ماسک"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/IMG_20260808_235504_839.jpg"
+  },
+  {
+    "id": 4633,
+    "name": "اسپری  NK_CX",
+    "slug": "%da%a9%d8%b1%d9%85-nk_cx",
+    "cats": [
+      "NK-CX",
+      "اکلدو",
+      "کرم"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/IMG_20260808_235855_352.jpg"
+  },
+  {
+    "id": 4563,
+    "name": "تونر آکنه اویل فیری A.C",
+    "slug": "%d8%aa%d9%88%d9%86%d8%b1-%d8%a2%da%a9%d9%86%d9%87-%d8%a7%d9%88%db%8c%d9%84-%d9%81%db%8c%d8%b1%db%8c-a-c",
+    "cats": [
+      "A.C",
+      "اکلدو",
+      "تونر"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/IMG_20260808_230957_918.jpg"
+  },
+  {
+    "id": 4552,
+    "name": "کرم آمینو",
+    "slug": "%da%a9%d8%b1%d9%85-%d8%a2%d9%85%db%8c%d9%86%d9%88",
+    "cats": [
+      "Eclat Du Teint",
+      "Whitening &amp; Pigmentation",
+      "کرم"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/IMG_20260808_225245_722.jpg"
+  },
+  {
+    "id": 4543,
+    "name": "استپ مدلینگ ماسک ریال کر",
+    "slug": "%d8%a7%d8%b3%d8%aa%d9%be-%d9%85%d8%af%d9%84%db%8c%d9%86%da%af-%d9%85%d8%a7%d8%b3%da%a9-%d8%b1%db%8c%d8%a7%d9%84-%da%a9%d8%b1",
+    "cats": [
+      "Eclat Du Teint",
+      "Skin Regeneration",
+      "ماسک"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/IMG_20260808_235956_199.jpg"
+  },
+  {
+    "id": 4538,
+    "name": "هیدرو بوستر PDRN",
+    "slug": "%d9%87%db%8c%d8%af%d8%b1%d9%88-%d8%a8%d9%88%d8%b3%d8%aa%d8%b1-pdrn",
+    "cats": [
+      "Eclat Du Teint",
+      "Skin Regeneration",
+      "سرم"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/IMG_20260808_224832_790.jpg"
+  },
+  {
+    "id": 4520,
+    "name": "کرم هیدرو کر",
+    "slug": "%da%a9%d8%b1%d9%85-%d9%87%db%8c%d8%af%d8%b1%d9%88-%da%a9%d8%b1",
+    "cats": [
+      "Eclat Du Teint",
+      "Skin Regeneration",
+      "کرم"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/IMG_20260808_233620_091.jpg"
+  },
+  {
+    "id": 4517,
+    "name": "تونر رسپریشن",
+    "slug": "%d8%aa%d9%88%d9%86%d8%b1-%d8%b1%d8%b3%d9%be%d8%b1%db%8c%d8%b4%d9%86",
+    "cats": [
+      "Respiration",
+      "اکلدو",
+      "تونر"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/IMG_20260808_230525_120.jpg"
+  },
+  {
+    "id": 4516,
+    "name": "تونر پروتئین شیر رویال",
+    "slug": "%d8%aa%d9%88%d9%86%d8%b1-%d9%be%d8%b1%d9%88%d8%aa%d8%a6%db%8c%d9%86-%d8%b4%db%8c%d8%b1-%d8%b1%d9%88%db%8c%d8%a7%d9%84",
+    "cats": [
+      "اکلدو",
+      "تونر"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/IMG_20260808_230500_297.jpg"
+  },
+  {
+    "id": 4505,
+    "name": "فوم شوینده سنتلا",
+    "slug": "%d9%81%d9%88%d9%85-%d8%b4%d9%88%db%8c%d9%86%d8%af%d9%87-%d8%b3%d9%86%d8%aa%d9%84%d8%a7",
+    "cats": [
+      "A.C Line",
+      "اکلدو",
+      "پاک‌کننده"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/IMG_20260808_231626_069.jpg"
+  },
+  {
+    "id": 4504,
+    "name": "آزولین کیور سولوشن امپل",
+    "slug": "%d8%a2%d8%b2%d9%88%d9%84%db%8c%d9%86-%da%a9%db%8c%d9%88%d8%b1-%d8%b3%d9%88%d9%84%d9%88%d8%b4%d9%86-%d8%a7%d9%85%d9%be%d9%84",
+    "cats": [
+      "Soothing",
+      "اکلدو",
+      "سرم"
+    ],
+    "image": "https://soha-teb.ir/wp-content/uploads/2026/08/Gemini_Generated_Image_m2fdpom2fdpom2fd.png"
+  }
+]

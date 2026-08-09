@@ -1,0 +1,182 @@
+[
+  {
+    "eclado_name": "A.C Centella Foam Cleanser",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/ac_faomcelanser.jpg",
+    "local": "/workspace/product-photos/references/eclado/a-c-centella-foam-cleanser.jpg",
+    "soha_id": 4505,
+    "soha_name": "فوم شوینده سنتلا",
+    "soha_slug": "%d9%81%d9%88%d9%85-%d8%b4%d9%88%db%8c%d9%86%d8%af%d9%87-%d8%b3%d9%86%d8%aa%d9%84%d8%a7",
+    "score": 27,
+    "had_image": true
+  },
+  {
+    "eclado_name": "A.C Centella Mask",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/A.C-Centalla-mask.png",
+    "local": "/workspace/product-photos/references/eclado/a-c-centella-mask.png",
+    "soha_id": 4675,
+    "soha_name": "ماسک آکنه سنتلا",
+    "soha_slug": "%d9%85%d8%a7%d8%b3%da%a9-%d8%a2%da%a9%d9%86%d9%87-%d8%b3%d9%86%d8%aa%d9%84%d8%a7",
+    "score": 25,
+    "had_image": false
+  },
+  {
+    "eclado_name": "A.C Control Ampoule F",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/af.jpg",
+    "local": "/workspace/product-photos/references/eclado/a-c-control-ampoule-f.jpg",
+    "soha_id": 4576,
+    "soha_name": "آمپول کنترل آکنه A.C",
+    "soha_slug": "%d8%a2%d9%85%d9%be%d9%88%d9%84-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%d8%a2%da%a9%d9%86%d9%87-a-c",
+    "score": 7,
+    "had_image": false
+  },
+  {
+    "eclado_name": "A.C Oil Free Toner",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/ac_feetoner.jpg",
+    "local": "/workspace/product-photos/references/eclado/a-c-oil-free-toner.jpg",
+    "soha_id": 4563,
+    "soha_name": "تونر آکنه اویل فیری A.C",
+    "soha_slug": "%d8%aa%d9%88%d9%86%d8%b1-%d8%a2%da%a9%d9%86%d9%87-%d8%a7%d9%88%db%8c%d9%84-%d9%81%db%8c%d8%b1%db%8c-a-c",
+    "score": 27,
+    "had_image": true
+  },
+  {
+    "eclado_name": "Activation Cream",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/activationcream.jpg",
+    "local": "/workspace/product-photos/references/eclado/activation-cream.jpg",
+    "soha_id": 4589,
+    "soha_name": "کرم اکتیویشن",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%a7%da%a9%d8%aa%db%8c%d9%88%db%8c%d8%b4%d9%86",
+    "score": 5,
+    "had_image": false
+  },
+  {
+    "eclado_name": "Advanced Creamy Pack",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/creamy.jpg",
+    "local": "/workspace/product-photos/references/eclado/advanced-creamy-pack.jpg",
+    "soha_id": 4634,
+    "soha_name": "ماسک کرمی ادونس",
+    "soha_slug": "%d9%85%d8%a7%d8%b3%da%a9-%da%a9%d8%b1%d9%85%db%8c-%d8%a7%d8%af%d9%88%d9%86%d8%b3",
+    "score": 27,
+    "had_image": true
+  },
+  {
+    "eclado_name": "Aloe Gel 500g",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/al_gel.jpg",
+    "local": "/workspace/product-photos/references/eclado/aloe-gel.jpg",
+    "soha_id": 4623,
+    "soha_name": "ژل ماساژ آلوئه",
+    "soha_slug": "%da%98%d9%84-%d9%85%d8%a7%d8%b3%d8%a7%da%98-%d8%a2%d9%84%d9%88%d8%a6%d9%87",
+    "score": 5,
+    "had_image": false
+  },
+  {
+    "eclado_name": "Alphabiome Brightening Mask",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/alpah.jpg",
+    "local": "/workspace/product-photos/references/eclado/alphabiome-brightening-mask.jpg",
+    "soha_id": 4677,
+    "soha_name": "ماسک روشن کننده آلفابیوم",
+    "soha_slug": "%d9%85%d8%a7%d8%b3%da%a9-%d8%b1%d9%88%d8%b4%d9%86-%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a2%d9%84%d9%81%d8%a7%d8%a8%db%8c%d9%88%d9%85",
+    "score": 25,
+    "had_image": false
+  },
+  {
+    "eclado_name": "Anionic Mask Pack",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/anionic.jpg",
+    "local": "/workspace/product-photos/references/eclado/anionic-daily-mask-pack.jpg",
+    "soha_id": 4676,
+    "soha_name": "شیت ماسک آنیونیک",
+    "soha_slug": "%d8%b4%db%8c%d8%aa-%d9%85%d8%a7%d8%b3%da%a9-%d8%a2%d9%86%db%8c%d9%88%d9%86%db%8c%da%a9",
+    "score": 25,
+    "had_image": false
+  },
+  {
+    "eclado_name": "Aquamarine Soil Pack",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/qu1.jpg",
+    "local": "/workspace/product-photos/references/eclado/aquamarine-soil-pack.jpg",
+    "soha_id": 4674,
+    "soha_name": "ماسک آکوامارین",
+    "soha_slug": "%d9%85%d8%a7%d8%b3%da%a9-%d8%a2%da%a9%d9%88%d8%a7%d9%85%d8%a7%d8%b1%db%8c%d9%86",
+    "score": 25,
+    "had_image": false
+  },
+  {
+    "eclado_name": "Argan Oil",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/ag_oil.jpg",
+    "local": "/workspace/product-photos/references/eclado/argan-oil.jpg",
+    "soha_id": 4385,
+    "soha_name": "لوسیون بدن آرگان",
+    "soha_slug": "%d9%84%d9%88%d8%b3%db%8c%d9%88%d9%86-%d8%a8%d8%af%d9%86-%d8%a2%d8%b1%da%af%d8%a7%d9%86",
+    "score": 5,
+    "had_image": false
+  },
+  {
+    "eclado_name": "AZULENE MOIST CREAM",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/auzule.jpg",
+    "local": "/workspace/product-photos/references/eclado/azulene-moist-cream.jpg",
+    "soha_id": 4679,
+    "soha_name": "مادلینگ ماسک آزولین",
+    "soha_slug": "%d9%85%d8%a7%d8%af%d9%84%db%8c%d9%86%da%af-%d9%85%d8%a7%d8%b3%da%a9-%d8%a2%d8%b2%d9%88%d9%84%db%8c%d9%86",
+    "score": 5,
+    "had_image": false
+  },
+  {
+    "eclado_name": "AZULENE MOIST SERUM",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/azulene.jpg",
+    "local": "/workspace/product-photos/references/eclado/azulene-moist-serum-2.jpg",
+    "soha_id": 4504,
+    "soha_name": "آزولین کیور سولوشن امپل",
+    "soha_slug": "%d8%a2%d8%b2%d9%88%d9%84%db%8c%d9%86-%da%a9%db%8c%d9%88%d8%b1-%d8%b3%d9%88%d9%84%d9%88%d8%b4%d9%86-%d8%a7%d9%85%d9%be%d9%84",
+    "score": 5,
+    "had_image": true
+  },
+  {
+    "eclado_name": "C.P 50 Ampoule",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/ampoule.jpg",
+    "local": "/workspace/product-photos/references/eclado/c-p-50-ampoule.jpg",
+    "soha_id": 4578,
+    "soha_name": "آمپول C.P 50",
+    "soha_slug": "%d8%a2%d9%85%d9%be%d9%88%d9%84-c-p-50",
+    "score": 29,
+    "had_image": false
+  },
+  {
+    "eclado_name": "Cell Magic Skin Lotion",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/cellmagoc_500.jpg",
+    "local": "/workspace/product-photos/references/eclado/cell-magic-skin-lotion-2.jpg",
+    "soha_id": 4654,
+    "soha_name": "لوسیون پوست سل مجیک",
+    "soha_slug": "%d9%84%d9%88%d8%b3%db%8c%d9%88%d9%86-%d9%be%d9%88%d8%b3%d8%aa-%d8%b3%d9%84-%d9%85%d8%ac%db%8c%da%a9",
+    "score": 5,
+    "had_image": false
+  },
+  {
+    "eclado_name": "Cell Memory Cream",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/cellmemory2.jpg",
+    "local": "/workspace/product-photos/references/eclado/cell-memory-cream-2.jpg",
+    "soha_id": 4591,
+    "soha_name": "کرم سل مموری",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%b3%d9%84-%d9%85%d9%85%d9%88%d8%b1%db%8c",
+    "score": 5,
+    "had_image": false
+  },
+  {
+    "eclado_name": "Cell Phyto Anti Wrinkle Eye Cream",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/cellPhyto.jpg",
+    "local": "/workspace/product-photos/references/eclado/cell-phyto-anti-wrinkle-eye-cream.jpg",
+    "soha_id": 4566,
+    "soha_name": "کرم دور چشم ضد چروک سل فیتو",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%af%d9%88%d8%b1-%da%86%d8%b4%d9%85-%d8%b6%d8%af-%da%86%d8%b1%d9%88%da%a9-%d8%b3%d9%84-%d9%81%db%8c%d8%aa%d9%88",
+    "score": 9,
+    "had_image": false
+  },
+  {
+    "eclado_name": "Cell Phyto Anti Wrinkle Serum",
+    "eclado_image": "https://eclado.com.au/wp-content/uploads/2024/04/phyto2.jpg",
+    "local": "/workspace/product-photos/references/eclado/cell-phyto-anti-wrinkle-serum.jpg",
+    "soha_id": 4572,
+    "soha_name": "سرم ضد چروک سل فیتو",
+    "soha_slug": "%d8%b3%d8%b1%d9%85-%d8%b6%d8%af-%da%86%d8%b1%d9%88%da%a9-%d8%b3%d9%84-%d9%81%db%8c%d8%aa%d9%88",
+    "score": 9,
+    "had_image": false
+  }
+]

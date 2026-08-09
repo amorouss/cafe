@@ -1,0 +1,372 @@
+[
+  {
+    "soha_id": 4407,
+    "soha_name": "بالم روز CC",
+    "soha_slug": "%d8%a8%d8%a7%d9%84%d9%85-%d8%b1%d9%88%d8%b2-cc",
+    "local": "/workspace/product-photos/references/rimpler/basic-hydro-cc-day-balm.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BASIC HYDRO CC Day Balm",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4407.jpg"
+  },
+  {
+    "soha_id": 4399,
+    "soha_name": "امولسیون پاک‌کننده آبرسان",
+    "soha_slug": "%d8%a7%d9%85%d9%88%d9%84%d8%b3%db%8c%d9%88%d9%86-%d9%be%d8%a7%da%a9%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86",
+    "local": "/workspace/product-photos/references/rimpler/basic-hydro-cleanser.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BASIC HYDRO Cleanser",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4399.jpg"
+  },
+  {
+    "soha_id": 4400,
+    "soha_name": "کرم روز آبرسان",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%b1%d9%88%d8%b2-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86",
+    "local": "/workspace/product-photos/references/rimpler/basic-hydro-day-cream.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BASIC HYDRO Day Cream",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4400.jpg"
+  },
+  {
+    "soha_id": 4406,
+    "soha_name": "ژل اسکراب لایه‌بردار شاداب‌کننده",
+    "soha_slug": "%da%98%d9%84-%d8%a7%d8%b3%da%a9%d8%b1%d8%a7%d8%a8-%d9%84%d8%a7%db%8c%d9%87%d8%a8%d8%b1%d8%af%d8%a7%d8%b1-%d8%b4%d8%a7%d8%af%d8%a7%d8%a8%da%a9%d9%86%d9%86%d8%af%d9%87",
+    "local": "/workspace/product-photos/references/rimpler/basic-hydro-fresh-peel.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BASIC HYDRO Fresh Peel",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4406.jpg"
+  },
+  {
+    "soha_id": 4398,
+    "soha_name": "تونیک آبرسان",
+    "soha_slug": "%d8%aa%d9%88%d9%86%db%8c%da%a9-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86",
+    "local": "/workspace/product-photos/references/rimpler/basic-hydro-tonic.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BASIC HYDRO Tonic",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4398.jpg"
+  },
+  {
+    "soha_id": 4404,
+    "soha_name": "تقویت آبرسانی ۳ در ۱",
+    "soha_slug": "%d8%aa%d9%82%d9%88%db%8c%d8%aa-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86%db%8c-%db%b3-%d8%af%d8%b1-%db%b1",
+    "local": "/workspace/product-photos/references/rimpler/basic-hydro-vital-flash.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BASIC HYDRO Vital Flash",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4404.jpg"
+  },
+  {
+    "soha_id": 4390,
+    "soha_name": "ژل پاک‌کننده کنترل چربی",
+    "soha_slug": "%da%98%d9%84-%d9%be%d8%a7%da%a9%da%a9%d9%86%d9%86%d8%af%d9%87-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%da%86%d8%b1%d8%a8%db%8c",
+    "local": "/workspace/product-photos/references/rimpler/basic-clear-the-cleanser.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BASIC CLEAR+ The Cleanser",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4390.jpg"
+  },
+  {
+    "soha_id": 4395,
+    "soha_name": "پیلینگ آنزیمی ملایم کنترل چربی",
+    "soha_slug": "%d9%be%db%8c%d9%84%db%8c%d9%86%da%af-%d8%a2%d9%86%d8%b2%db%8c%d9%85%db%8c-%d9%85%d9%84%d8%a7%db%8c%d9%85-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%da%86%d8%b1%d8%a8%db%8c",
+    "local": "/workspace/product-photos/references/rimpler/basic-clear-the-peel.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BASIC CLEAR+ The Peel",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4395.jpg"
+  },
+  {
+    "soha_id": 4410,
+    "soha_name": "کرم ۲۴ ساعته روشن‌کننده و ضد لک قوی",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%db%b2%db%b4-%d8%b3%d8%a7%d8%b9%d8%aa%d9%87-%d8%b1%d9%88%d8%b4%d9%86%da%a9%d9%86%d9%86%d8%af%d9%87-%d9%88-%d8%b6%d8%af-%d9%84%da%a9-%d9%82%d9%88%db%8c",
+    "local": "/workspace/product-photos/references/rimpler/brightening-cream.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BRIGHTENING Cream",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4410.jpg"
+  },
+  {
+    "soha_id": 4411,
+    "soha_name": "سرم ضد لک قوی",
+    "soha_slug": "%d8%b3%d8%b1%d9%85-%d8%b6%d8%af-%d9%84%da%a9-%d9%82%d9%88%db%8c",
+    "local": "/workspace/product-photos/references/rimpler/brightening-serum.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BRIGHTENING Serum",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4411.jpg"
+  },
+  {
+    "soha_id": 4409,
+    "soha_name": "تونیک روشن‌کننده با اسید میوه",
+    "soha_slug": "%d8%aa%d9%88%d9%86%db%8c%da%a9-%d8%b1%d9%88%d8%b4%d9%86%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a8%d8%a7-%d8%a7%d8%b3%db%8c%d8%af-%d9%85%db%8c%d9%88%d9%87",
+    "local": "/workspace/product-photos/references/rimpler/brightening-tonic.jpg",
+    "source": "drrimpler_official",
+    "source_name": "BRIGHTENING Tonic",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4409.jpg"
+  },
+  {
+    "soha_id": 4482,
+    "soha_name": "کرم ضدآفتاب صورت SPF30",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%b6%d8%af%d8%a2%d9%81%d8%aa%d8%a7%d8%a8-%d8%b5%d9%88%d8%b1%d8%aa-spf30",
+    "local": "/workspace/product-photos/references/rimpler/pure-sun-cream-face-spf-30.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Pure Sun CREAM FACE SPF 30",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4482.jpg"
+  },
+  {
+    "soha_id": 4487,
+    "soha_name": "کرم محافظتی SPF50+",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d9%85%d8%ad%d8%a7%d9%81%d8%b8%d8%aa%db%8c-spf50",
+    "local": "/workspace/product-photos/references/rimpler/pure-sun-cream-face-spf-50.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Pure Sun CREAM FACE SPF 50+",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4487.jpg"
+  },
+  {
+    "soha_id": 4485,
+    "soha_name": "لوسیون ضدآفتاب SPF30",
+    "soha_slug": "%d9%84%d9%88%d8%b3%db%8c%d9%88%d9%86-%d8%b6%d8%af%d8%a2%d9%81%d8%aa%d8%a7%d8%a8-spf30",
+    "local": "/workspace/product-photos/references/rimpler/pure-sun-emulsion-body-spf-30.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Pure Sun EMULSION BODY SPF 30",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4485.jpg"
+  },
+  {
+    "soha_id": 4486,
+    "soha_name": "لوسیون ضدآفتاب بدن SPF50",
+    "soha_slug": "%d9%84%d9%88%d8%b3%db%8c%d9%88%d9%86-%d8%b6%d8%af%d8%a2%d9%81%d8%aa%d8%a7%d8%a8-%d8%a8%d8%af%d9%86-spf50",
+    "local": "/workspace/product-photos/references/rimpler/pure-sun-emulsion-body-spf-50.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Pure Sun EMULSION BODY SPF 50",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4486.jpg"
+  },
+  {
+    "soha_id": 4479,
+    "soha_name": "ماسک ترمیم‌کننده عمیق پس از آفتاب",
+    "soha_slug": "%d9%85%d8%a7%d8%b3%da%a9-%d8%aa%d8%b1%d9%85%db%8c%d9%85%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%b9%d9%85%db%8c%d9%82-%d9%be%d8%b3-%d8%a7%d8%b2-%d8%a2%d9%81%d8%aa%d8%a7%d8%a8",
+    "local": "/workspace/product-photos/references/rimpler/pure-sun-cool-down-balm.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Pure Sun COOL DOWN BALM",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4479.jpg"
+  },
+  {
+    "soha_id": 4439,
+    "soha_name": "کرم تایملس ضد چروک Q10",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%aa%d8%a7%db%8c%d9%85%d9%84%d8%b3-%d8%b6%d8%af-%da%86%d8%b1%d9%88%da%a9-q10",
+    "local": "/workspace/product-photos/references/rimpler/xcelent-cream-timeless-age-q10.jpg",
+    "source": "drrimpler_official",
+    "source_name": "XCELENT Cream Timeless Age Q10",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4439.jpg"
+  },
+  {
+    "soha_id": 4438,
+    "soha_name": "کرم ویتالیتی Q10",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d9%88%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%aa%db%8c-q10",
+    "local": "/workspace/product-photos/references/rimpler/xcelent-cream-vitality-q10.jpg",
+    "source": "drrimpler_official",
+    "source_name": "XCELENT Cream Vitality Q10",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4438.jpg"
+  },
+  {
+    "soha_id": 4441,
+    "soha_name": "کرم دورچشم لیفت قوی Q10",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%af%d9%88%d8%b1%da%86%d8%b4%d9%85-%d9%84%db%8c%d9%81%d8%aa-%d9%82%d9%88%db%8c-q10",
+    "local": "/workspace/product-photos/references/rimpler/xcelent-eye-perfection-q10.jpg",
+    "source": "drrimpler_official",
+    "source_name": "XCELENT Eye Perfection Q10",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4441.jpg"
+  },
+  {
+    "soha_id": 4412,
+    "soha_name": "کرم پاک‌کننده آبرسان ضد چروک",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d9%be%d8%a7%da%a9%da%a9%d9%86%d9%86%d8%af%d9%87-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86-%d8%b6%d8%af-%da%86%d8%b1%d9%88%da%a9",
+    "local": "/workspace/product-photos/references/rimpler/cutanova-face-spa-cleansing-cream-aqua-pure.jpg",
+    "source": "drrimpler_official",
+    "source_name": "CUTANOVA FACE SPA Cleansing Cream Aqua Pure",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4412.jpg"
+  },
+  {
+    "soha_id": 4414,
+    "soha_name": "کرم آبرسان انرژی‌بخش",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86-%d8%a7%d9%86%d8%b1%da%98%db%8c%d8%a8%d8%ae%d8%b4",
+    "local": "/workspace/product-photos/references/rimpler/cutanova-face-spa-cream-aqua-energy.jpg",
+    "source": "drrimpler_official",
+    "source_name": "CUTANOVA FACE SPA Cream Aqua Energy",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4414.jpg"
+  },
+  {
+    "soha_id": 4417,
+    "soha_name": "کرم محافظت‌کننده پپتاید",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d9%85%d8%ad%d8%a7%d9%81%d8%b8%d8%aa%da%a9%d9%86%d9%86%d8%af%d9%87-%d9%be%d9%be%d8%aa%d8%a7%db%8c%d8%af",
+    "local": "/workspace/product-photos/references/rimpler/cutanova-face-spa-cream-aqua-protect.jpg",
+    "source": "drrimpler_official",
+    "source_name": "CUTANOVA FACE SPA Cream Aqua Protect",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4417.jpg"
+  },
+  {
+    "soha_id": 4415,
+    "soha_name": "کرم آبرسان ترمیم و بازسازی‌کننده",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86-%d8%aa%d8%b1%d9%85%db%8c%d9%85-%d9%88-%d8%a8%d8%a7%d8%b2%d8%b3%d8%a7%d8%b2%db%8c%da%a9%d9%86%d9%86%d8%af%d9%87",
+    "local": "/workspace/product-photos/references/rimpler/cutanova-face-spa-cream-aqua-repair.jpg",
+    "source": "drrimpler_official",
+    "source_name": "CUTANOVA FACE SPA Cream Aqua Repair",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4415.jpg"
+  },
+  {
+    "soha_id": 4416,
+    "soha_name": "کرم کانتورینگ دور چشم",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%da%a9%d8%a7%d9%86%d8%aa%d9%88%d8%b1%db%8c%d9%86%da%af-%d8%af%d9%88%d8%b1-%da%86%d8%b4%d9%85",
+    "local": "/workspace/product-photos/references/rimpler/cutanova-face-spa-cream-eye-contour-aqua-complete.jpg",
+    "source": "drrimpler_official",
+    "source_name": "CUTANOVA FACE SPA Cream Eye Contour Aqua Complete",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4416.jpg"
+  },
+  {
+    "soha_id": 4413,
+    "soha_name": "تونیک آبرسان ضد چروک",
+    "soha_slug": "%d8%aa%d9%88%d9%86%db%8c%da%a9-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86-%d8%b6%d8%af-%da%86%d8%b1%d9%88%da%a9",
+    "local": "/workspace/product-photos/references/rimpler/cutanova-face-spa-tonic-aqua-fresh.jpg",
+    "source": "drrimpler_official",
+    "source_name": "CUTANOVA FACE SPA Tonic Aqua Fresh",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4413.jpg"
+  },
+  {
+    "soha_id": 4480,
+    "soha_name": "ماسک پیل‌آف لایه‌بردار AHA",
+    "soha_slug": "%d9%85%d8%a7%d8%b3%da%a9-%d9%be%db%8c%d9%84%d8%a2%d9%81-%d9%84%d8%a7%db%8c%d9%87%d8%a8%d8%b1%d8%af%d8%a7%d8%b1-aha",
+    "local": "/workspace/product-photos/references/rimpler/intense-flow-mask-aha.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Intense Flow MASK AHA",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4480.jpg"
+  },
+  {
+    "soha_id": 4476,
+    "soha_name": "ماسک آبرسان آلوئه‌ورا",
+    "soha_slug": "%d9%85%d8%a7%d8%b3%da%a9-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86-%d8%a2%d9%84%d9%88%d8%a6%d9%87%d9%88%d8%b1%d8%a7",
+    "local": "/workspace/product-photos/references/rimpler/intense-flow-mask-aloe.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Intense Flow Mask Aloe+",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4476.jpg"
+  },
+  {
+    "soha_id": 4474,
+    "soha_name": "ماسک کنترل چربی و آرام‌بخش",
+    "soha_slug": "%d9%85%d8%a7%d8%b3%da%a9-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%da%86%d8%b1%d8%a8%db%8c-%d9%88-%d8%a2%d8%b1%d8%a7%d9%85%d8%a8%d8%ae%d8%b4",
+    "local": "/workspace/product-photos/references/rimpler/intense-flow-mask-balance.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Intense Flow MASK BALANCE",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4474.jpg"
+  },
+  {
+    "soha_id": 4477,
+    "soha_name": "ماسک آبرسان و کنترل چربی پروبیوتیک",
+    "soha_slug": "%d9%85%d8%a7%d8%b3%da%a9-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86-%d9%88-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%da%86%d8%b1%d8%a8%db%8c-%d9%be%d8%b1%d9%88%d8%a8%db%8c%d9%88%d8%aa%db%8c%da%a9",
+    "local": "/workspace/product-photos/references/rimpler/intense-flow-mask-niacinamid.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Intense Flow MASK NIACINAMID+",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4477.jpg"
+  },
+  {
+    "soha_id": 4443,
+    "soha_name": "فوم شستشوی عمیق صورت",
+    "soha_slug": "%d9%81%d9%88%d9%85-%d8%b4%d8%b3%d8%aa%d8%b4%d9%88%db%8c-%d8%b9%d9%85%db%8c%d9%82-%d8%b5%d9%88%d8%b1%d8%aa",
+    "local": "/workspace/product-photos/references/rimpler/men-deep-cleansing-foam.jpg",
+    "source": "drrimpler_official",
+    "source_name": "MEN Deep Cleansing Foam",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4443.jpg"
+  },
+  {
+    "soha_id": 4418,
+    "soha_name": "موس آرایشی کامل ۴ در ۱ رویال",
+    "soha_slug": "%d9%85%d9%88%d8%b3-%d8%a2%d8%b1%d8%a7%db%8c%d8%b4%db%8c-%da%a9%d8%a7%d9%85%d9%84-%db%b4-%d8%af%d8%b1-%db%b1-%d8%b1%d9%88%db%8c%d8%a7%d9%84",
+    "local": "/workspace/product-photos/references/rimpler/limited-royal-finish.jpg",
+    "source": "drrimpler_official",
+    "source_name": "LIMITED Royal Finish",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4418.jpg"
+  },
+  {
+    "soha_id": 4493,
+    "soha_name": "کرم ضد تعریق بدن",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%b6%d8%af-%d8%aa%d8%b9%d8%b1%db%8c%d9%82-%d8%a8%d8%af%d9%86",
+    "local": "/workspace/product-photos/references/rimpler/pure-body-deo-cream.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Pure Body DEO CREAM",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4493.jpg"
+  },
+  {
+    "soha_id": 4468,
+    "soha_name": "ژل هیالورونیک ماتریکس خالص",
+    "soha_slug": "%da%98%d9%84-%d9%87%db%8c%d8%a7%d9%84%d9%88%d8%b1%d9%88%d9%86%db%8c%da%a9-%d9%85%d8%a7%d8%aa%d8%b1%db%8c%da%a9%d8%b3-%d8%ae%d8%a7%d9%84%d8%b5",
+    "local": "/workspace/product-photos/references/rimpler/special-max-moisture-matrix.jpg",
+    "source": "drrimpler_official",
+    "source_name": "SPECIAL Max Moisture Matrix",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4468.jpg"
+  },
+  {
+    "soha_id": 4496,
+    "soha_name": "آمپول آبرسان Hydro Max",
+    "soha_slug": "%d8%a2%d9%85%d9%be%d9%88%d9%84-%d8%a2%d8%a8%d8%b1%d8%b3%d8%a7%d9%86-hydro-max",
+    "local": "/workspace/product-photos/references/rimpler/tec-med-hydro-fusion.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Tec Med HYDRO FUSION",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4496.jpg"
+  },
+  {
+    "soha_id": 4499,
+    "soha_name": "آمپول ترمیمی Repair Max",
+    "soha_slug": "%d8%a2%d9%85%d9%be%d9%88%d9%84-%d8%aa%d8%b1%d9%85%db%8c%d9%85%db%8c-repair-max",
+    "local": "/workspace/product-photos/references/rimpler/tec-med-repair-fusion.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Tec Med REPAIR FUSION",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4499.jpg"
+  },
+  {
+    "soha_id": 4494,
+    "soha_name": "آمپول اثرگذاری Effect Max",
+    "soha_slug": "%d8%a2%d9%85%d9%be%d9%88%d9%84-%d8%a7%d8%ab%d8%b1%da%af%d8%b0%d8%a7%d8%b1%db%8c-effect-max",
+    "local": "/workspace/product-photos/references/rimpler/tec-med-lift-fusion.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Tec Med LIFT FUSION",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4494.jpg"
+  },
+  {
+    "soha_id": 4498,
+    "soha_name": "آمپول پروبیوتیک Probiotic Max",
+    "soha_slug": "%d8%a2%d9%85%d9%be%d9%88%d9%84-%d9%be%d8%b1%d9%88%d8%a8%db%8c%d9%88%d8%aa%db%8c%da%a9-probiotic-max",
+    "local": "/workspace/product-photos/references/rimpler/tec-med-balance-fusion.jpg",
+    "source": "drrimpler_official",
+    "source_name": "Tec Med BALANCE FUSION",
+    "had_image": false,
+    "white_bg": "/workspace/product-photos/white-bg/4498.jpg"
+  }
+]

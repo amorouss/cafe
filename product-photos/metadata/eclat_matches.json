@@ -1,0 +1,377 @@
+[
+  {
+    "source_name": "Eclat du teint amino cream 50ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_teint_amino_cream_50ml_-_KRKOCO-2321262.png?v=1723371315",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-amino-cream-50ml.png",
+    "soha_id": 4552,
+    "soha_name": "کرم آمینو",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%a2%d9%85%db%8c%d9%86%d9%88",
+    "score": 15,
+    "rule": [
+      "amino cream",
+      "کرم آمینو"
+    ],
+    "had_image": true,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint Aqua Intensive BB Cream 40g",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_teint_Aqua_Intensive_BB_Cream_40g_-_KRKOCO-2321263.png?v=1723371320",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-aqua-intensive-bb-cream-40g.png",
+    "soha_id": 4701,
+    "soha_name": "آکوا اینتنسیو بی‌بی کرم",
+    "soha_slug": "%d8%a2%da%a9%d9%88%d8%a7-%d8%a7%db%8c%d9%86%d8%aa%d9%86%d8%b3%db%8c%d9%88-%d8%a8%db%8c%d8%a8%db%8c-%da%a9%d8%b1%d9%85",
+    "score": 15,
+    "rule": [
+      "bb cream",
+      "بی بی"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du Teint Biome Black Sugar Gommage Peeling Gel 150ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/c3f35f7b86bc2111d3ccf28599ed6da9.png?v=1753898627",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-biome-black-sugar-gommage-peeling-gel-150ml.png",
+    "soha_id": 4559,
+    "soha_name": "گرین پیلینگ",
+    "soha_slug": "%da%af%d8%b1%db%8c%d9%86-%d9%be%db%8c%d9%84%db%8c%d9%86%da%af",
+    "score": 15,
+    "rule": [
+      "green peeling",
+      "گرین پیلینگ"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint Bright Lucent Cream 50ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/de3fbc9b24513094b179a7e929131c2f.png?v=1753972229",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-bright-lucent-cream-50ml.png",
+    "soha_id": 4522,
+    "soha_name": "کرم برایت",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d8%a8%d8%b1%d8%a7%db%8c%d8%aa",
+    "score": 10,
+    "rule": [
+      "bright lucent",
+      "برایت"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "ECLAT DU TEINT Clarifying Emulsion 280ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/1fe10f7623b133e32519e9373c7aab4b.png?v=1753971714",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-clarifying-emulsion-280ml.png",
+    "soha_id": 4434,
+    "soha_name": "امولسیون کاهش رشد موهای زائد",
+    "soha_slug": "%d8%a7%d9%85%d9%88%d9%84%d8%b3%db%8c%d9%88%d9%86-%da%a9%d8%a7%d9%87%d8%b4-%d8%b1%d8%b4%d8%af-%d9%85%d9%88%d9%87%d8%a7%db%8c-%d8%b2%d8%a7%d8%a6%d8%af",
+    "score": 10,
+    "rule": [
+      "clarifying emulsion",
+      "امولسیون"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du Teint Concentrated Waterdrop 30ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_teint_Consentrated_waterdrop_30ml_-_KRKOCO-2321264.png?v=1723371326",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-consentrated-waterdrop-30ml.png",
+    "soha_id": 4538,
+    "soha_name": "هیدرو بوستر PDRN",
+    "soha_slug": "%d9%87%db%8c%d8%af%d8%b1%d9%88-%d8%a8%d9%88%d8%b3%d8%aa%d8%b1-pdrn",
+    "score": 20,
+    "rule": [
+      "pdrn",
+      "هیدرو بوستر"
+    ],
+    "had_image": true,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint Core Radiance Waterdrop Ampoule (95ml)",
+    "source_image": "http://krkoco.com/cdn/shop/files/6549cac361ef13435b7ff8ffc0298661.png?v=1776962998",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-core-radiance-waterdrop-ampoule-95ml.png",
+    "soha_id": 4661,
+    "soha_name": "آمپول NK-CX Core",
+    "soha_slug": "%d8%a2%d9%85%d9%be%d9%88%d9%84-nk-cx-core",
+    "score": 10,
+    "rule": [
+      "viola",
+      "ویولا"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint Effective Action Lifting Cream 50ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_teint_Effective_Action_Lifting_Cream_50ml_-_KRKOCO-2321265.png?v=1723371332",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-effective-action-lifting-cream-50ml.png",
+    "soha_id": 4539,
+    "soha_name": "کرم لیفتینگ اکتیو اکشن",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d9%84%db%8c%d9%81%d8%aa%db%8c%d9%86%da%af-%d8%a7%da%a9%d8%aa%db%8c%d9%88-%d8%a7%da%a9%d8%b4%d9%86",
+    "score": 15,
+    "rule": [
+      "lifting cream",
+      "لیفتینگ"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "ECLAT DU TEINT Foaming Cleanser 140ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/ECLAT_DU_TEINT_Foaming_Cleanser_140ml_-_KRKOCO-2321266.jpg?v=1723371337",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-foaming-cleanser-140ml.jpg",
+    "soha_id": 4683,
+    "soha_name": "فومینگ کلینزر",
+    "soha_slug": "%d9%81%d9%88%d9%85%db%8c%d9%86%da%af-%da%a9%d9%84%db%8c%d9%86%d8%b2%d8%b1",
+    "score": 15,
+    "rule": [
+      "foaming cleanser",
+      "فوم"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "ECLAT DU TEINT Hydrating Toner 950ml &Hydrating Essence 30ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/ECLAT_DU_TEINT_Hydrating_Toner_950ml_Hydrating_Essence_30ml_-_KRKOCO-2321268.png?v=1723371348",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-hydrating-toner-950ml-hydrating-essence-30ml.png",
+    "soha_id": 4555,
+    "soha_name": "تونر/اسنس هیدراتینگ",
+    "soha_slug": "%d8%aa%d9%88%d9%86%d8%b1-%d8%a7%d8%b3%d9%86%d8%b3-%d9%87%db%8c%d8%af%d8%b1%d8%a7%d8%aa%db%8c%d9%86%da%af",
+    "score": 15,
+    "rule": [
+      "hydrating toner",
+      "هیدراتینگ"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint Hydro Care Cream 40ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_teint_Hydro_Care_Cream_40ml_-_KRKOCO-2321269.png?v=1723371353",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-hydro-care-cream-40ml.png",
+    "soha_id": 4520,
+    "soha_name": "کرم هیدرو کر",
+    "soha_slug": "%da%a9%d8%b1%d9%85-%d9%87%db%8c%d8%af%d8%b1%d9%88-%da%a9%d8%b1",
+    "score": 15,
+    "rule": [
+      "hydro care",
+      "هیدرو کر"
+    ],
+    "had_image": true,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du Teint Hydrolyzed Lupine Protein Gel 150ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_Teint_Hydrolyzed_Lupine_Protein_Gel_150ml_-_KRKOCO-2321270.png?v=1723371359",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-hydrolyzed-lupine-protein-gel-150ml.png",
+    "soha_id": 4687,
+    "soha_name": "ژل هایدرو لوپین",
+    "soha_slug": "%da%98%d9%84-%d9%87%d8%a7%db%8c%d8%af%d8%b1%d9%88-%d9%84%d9%88%d9%be%db%8c%d9%86",
+    "score": 15,
+    "rule": [
+      "lupine protein gel",
+      "لوپین"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du Teint Hydrolyzed Lupine Protein Gel 500ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/d9b019c03b5f24b7d0cbd82dd93ea690.png?v=1753899727",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-hydrolyzed-lupine-protein-gel-500ml.png",
+    "soha_id": 4556,
+    "soha_name": "ژل سفید لوپین",
+    "soha_slug": "%da%98%d9%84-%d8%b3%d9%81%db%8c%d8%af-%d9%84%d9%88%d9%be%db%8c%d9%86",
+    "score": 15,
+    "rule": [
+      "lupine protein gel",
+      "لوپین"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint La Mousse Foaming Cleanser (490ml)",
+    "source_image": "http://krkoco.com/cdn/shop/files/27b1bef4612c8d06436e3930c51f97f5.png?v=1776963526",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-la-mousse-foaming-cleanser-490ml.png",
+    "soha_id": 4682,
+    "soha_name": "کلینزر ریچ بابل",
+    "soha_slug": "%da%a9%d9%84%db%8c%d9%86%d8%b2%d8%b1-%d8%b1%db%8c%da%86-%d8%a8%d8%a7%d8%a8%d9%84",
+    "score": 15,
+    "rule": [
+      "foaming cleanser",
+      "فوم"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint Relief Cream 50ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_teint_Relief_Cream_50ml_-_KRKOCO-2321272.png?v=1723371371",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-relief-cream-50ml.png",
+    "soha_id": 4702,
+    "soha_name": "سولوشن ریلیف",
+    "soha_slug": "%d8%b3%d9%88%d9%84%d9%88%d8%b4%d9%86-%d8%b1%db%8c%d9%84%db%8c%d9%81",
+    "score": 15,
+    "rule": [
+      "relief cream",
+      "کرم ریلیف"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du Teint Relief Toner 200ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/e8df77b3d76a9a2c5e999eef0859da08.png?v=1753897873",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-relief-toner-200ml.png",
+    "soha_id": 4548,
+    "soha_name": "ریلیف تونر",
+    "soha_slug": "%d8%b1%db%8c%d9%84%db%8c%d9%81-%d8%aa%d9%88%d9%86%d8%b1",
+    "score": 15,
+    "rule": [
+      "relief toner",
+      "تونر ریلیف"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint rich cleansing milk 500ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_teint_rich_cleansing_milk_1L_-_KRKOCO-2321275.png?v=1723371388",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-rich-cleansing-milk-1l.png",
+    "soha_id": 4553,
+    "soha_name": "شیر پاک‌کن آنتی‌پولوشن",
+    "soha_slug": "%d8%b4%db%8c%d8%b1-%d9%be%d8%a7%da%a9%da%a9%d9%86-%d8%a2%d9%86%d8%aa%db%8c%d9%be%d9%88%d9%84%d9%88%d8%b4%d9%86",
+    "score": 15,
+    "rule": [
+      "rich cleansing milk",
+      "شیر پاک"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint rich cleansing milk 1000ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_teint_rich_cleansing_milk_500ml_-_KRKOCO-2321276.png?v=1723371394",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-rich-cleansing-milk-500ml.png",
+    "soha_id": 4710,
+    "soha_name": "کلینزر پیوریفایینگ (شیر پاک کن)",
+    "soha_slug": "%da%a9%d9%84%db%8c%d9%86%d8%b2%d8%b1-%d9%be%db%8c%d9%88%d8%b1%db%8c%d9%81%d8%a7%db%8c%db%8c%d9%86%da%af-%d8%b4%db%8c%d8%b1-%d9%be%d8%a7%da%a9-%da%a9%d9%86",
+    "score": 10,
+    "rule": [
+      "rich cleansing milk",
+      "شیر پاک"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint Spirulina Cooling Mask 1box (30ea)",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_teint_Spirulina_Cooling_Mask_1box_30ea_-_KRKOCO-2321277.png?v=1723371399",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-spirulina-cooling-mask-1box-30ea.png",
+    "soha_id": 4616,
+    "soha_name": "ماسک اسپیرولینا",
+    "soha_slug": "%d9%85%d8%a7%d8%b3%da%a9-%d8%a7%d8%b3%d9%be%db%8c%d8%b1%d9%88%d9%84%db%8c%d9%86%d8%a7",
+    "score": 10,
+    "rule": [
+      "spirulina cooling",
+      "اسپیرولینا"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "ECLAT DU TEINT Spirulina Enzyme Cleanser 80g",
+    "source_image": "http://krkoco.com/cdn/shop/files/ECLAT_DU_TEINT_Spirulina_Enzyme_Cleanser_100ml_-_KRKOCO-2321278.png?v=1723371405",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-spirulina-enzyme-cleanser.png",
+    "soha_id": 4712,
+    "soha_name": "پودر آنزیم",
+    "soha_slug": "%d9%be%d9%88%d8%af%d8%b1-%d8%a2%d9%86%d8%b2%db%8c%d9%85",
+    "score": 10,
+    "rule": [
+      "enzyme cleanser",
+      "پودر آنزیم"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "ECLAT DU TEINT The Real Care 2-Step Modeling Mask (CICA B5)",
+    "source_image": "http://krkoco.com/cdn/shop/files/ECLAT_DU_TEINT_the_real_care_2_step_modeling_mask_cica_b5_5_ea_-_KRKOCO-2321279.png?v=1777460315",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-the-real-care-2-step-modeling-mask-cica-b5-5-ea.png",
+    "soha_id": 4543,
+    "soha_name": "استپ مدلینگ ماسک ریال کر",
+    "soha_slug": "%d8%a7%d8%b3%d8%aa%d9%be-%d9%85%d8%af%d9%84%db%8c%d9%86%da%af-%d9%85%d8%a7%d8%b3%da%a9-%d8%b1%db%8c%d8%a7%d9%84-%da%a9%d8%b1",
+    "score": 15,
+    "rule": [
+      "modeling mask",
+      "استپ مدلینگ"
+    ],
+    "had_image": true,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint Viola Tricolor Waterdrop Ampoule (95ml)",
+    "source_image": "http://krkoco.com/cdn/shop/files/7ced40d7dd8e5aca9154da99590f17df.png?v=1776962921",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-viola-tricolor-waterdrop-ampoule-95ml.png",
+    "soha_id": 4644,
+    "soha_name": "رویال اکسو پروتئین آمپول",
+    "soha_slug": "%d8%b1%d9%88%db%8c%d8%a7%d9%84-%d8%a7%da%a9%d8%b3%d9%88-%d9%be%d8%b1%d9%88%d8%aa%d8%a6%db%8c%d9%86-%d8%a2%d9%85%d9%be%d9%88%d9%84",
+    "score": 10,
+    "rule": [
+      "viola",
+      "ویولا"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Eclat du teint White Clay Mask 400ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/Eclat_du_teint_White_Clay_Mask_200ml_-_KRKOCO-2321283.png?v=1754069263",
+    "local": "/workspace/product-photos/references/eclat/eclat-du-teint-white-clay-mask-200ml.png",
+    "soha_id": 4558,
+    "soha_name": "پیور هرب پک",
+    "soha_slug": "%d9%be%db%8c%d9%88%d8%b1-%d9%87%d8%b1%d8%a8-%d9%be%da%a9",
+    "score": 15,
+    "rule": [
+      "pure herb",
+      "پیور هرب"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "Elcat du teint Aftercare sun cream 50ml",
+    "source_image": "http://krkoco.com/cdn/shop/files/Elcat_du_teint_Aftercare_sun_cream_50ml_-_KRKOCO-2321284.png?v=1723371439",
+    "local": "/workspace/product-photos/references/eclat/elcat-du-teint-aftercare-sun-cream-50ml.png",
+    "soha_id": 4700,
+    "soha_name": "ضد آفتاب افتر کر",
+    "soha_slug": "%d8%b6%d8%af-%d8%a2%d9%81%d8%aa%d8%a7%d8%a8-%d8%a7%d9%81%d8%aa%d8%b1-%da%a9%d8%b1",
+    "score": 15,
+    "rule": [
+      "sun cream",
+      "ضدآفتاب"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  },
+  {
+    "source_name": "ECLAT DU TEINT The True Care Cica Cotton Mask (1 Box - 5 Masks)",
+    "source_image": "http://krkoco.com/cdn/shop/files/ECLAT_DU_TEINT_The_True_Care_Cica_Cotton_Mask_1_Box_-_5_Masks_-_KRKOCO-2321280.png?v=1777460470",
+    "local": "/workspace/product-photos/references/eclat/the-true-care-cica-cotton-mask-1-box-5-masks.png",
+    "soha_id": 4699,
+    "soha_name": "ترو کر سیکا کاتن ماسک",
+    "soha_slug": "%d8%aa%d8%b1%d9%88-%da%a9%d8%b1-%d8%b3%db%8c%da%a9%d8%a7-%da%a9%d8%a7%d8%aa%d9%86-%d9%85%d8%a7%d8%b3%da%a9",
+    "score": 15,
+    "rule": [
+      "cica cotton",
+      "سیکا"
+    ],
+    "had_image": false,
+    "brand": "eclat"
+  }
+]
